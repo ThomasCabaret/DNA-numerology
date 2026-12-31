@@ -14,13 +14,10 @@ The exact joint probability is \(P(A)\,P(G\mid A)\,P(R\mid A,G)\). The authors c
 
 \panel{Blue}{A checkable limit on the inference}{If the comparison fixes which codon families split, the observed transformation pattern is guaranteed. Then \(P(R\mid A,G)=1\) whenever the conditioning event is possible. The other two probabilities also change. Simply dropping the factor 0.017 would leave an inconsistent calculation.}
 
-\sub{2017 \enspace Two discrepancies we can verify}
-A later paper uses a different score and supplies a public generator.\src{2,3} These findings apply to that later test.
+\panel{Rust}{A methodological gap in 2013. How was the pattern found?}{The published settings let us describe the target. They leave the discovery process unclear. Which objects and patterns were considered, which rules changed along the way, and what determined when to stop? To support a claim this strong, the analysis should have separated biologically expected structure from the residual pattern and tested how often the full search would find something equally striking in comparison data.}
 
-\fact{Rust}{The example reverses a probability.} The text gives each family starting with two G or C bases a 90\% chance of staying whole. The example passes 0.9 as the probability of splitting. The implemented comparison keeps only integers 145 through 159 out of 160 possible draws, or 9.375\%. We cannot tell which settings produced the published table.
+\sub{2017 \enspace Two checks on the later test\src{2,3}}
 
-\fact{Rust}{Zero successes do not set a hard upper bound.} The paper treats no joint successes in \(10^{10}\) trials as an upper estimate of \(10^{-10}\). At that very probability, zero successes would still occur about 37\% of the time. For independent trials with constant probability, the one-sided 95\% upper confidence limit is
-\[
-  1-0.05^{1/10^{10}}\ \simeq\ 3.0\times10^{-10}.
-\]
-\smallprint{This interval addresses simulation uncertainty alone. It leaves the choice of search procedure and the model of alternative codes open.}
+\fact{Rust}{The example reverses a probability.} Families starting with two G or C bases stay whole 90\% of the time in the text. The example sets the splitting parameter to 0.9, leaving only 15 of 160 draws (9.375\%) whole. The settings used for the published table remain unclear.
+
+\fact{Rust}{Zero successes do not set a hard upper bound.} With \(10^{10}\) independent trials at the paper's proposed upper estimate of \(10^{-10}\), the chance of zero successes is still 37\%. For a constant success probability, the one-sided 95\% upper confidence limit after zero hits is \(1-0.05^{1/10^{10}}\simeq 3.0\times10^{-10}\). This addresses simulation uncertainty alone.
