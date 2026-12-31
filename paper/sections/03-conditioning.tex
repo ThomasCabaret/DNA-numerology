@@ -1,0 +1,39 @@
+\heading{02}{BIOLOGICAL STRUCTURE}{What is already built in?}
+\lead{A codon is a three-letter word. The standard table maps 64 such words to 20 amino acids and a stop signal.\src{4} Many words have the same meaning. A fair comparison must say which parts of this redundancy it preserves.}
+
+\sub{A controlled change of labels}
+Keep each set of synonymous codons together, leave stops fixed and exchange amino acids only within classes of equal codon count. For example, phenylalanine and cysteine each have two codons. Interchanging them changes where their masses appear but preserves their total contribution.
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+\fill[Mist,rounded corners=3pt] (0,0) rectangle (168,-32);
+\foreach \x/\title/\leftmass/\rightmass in {4/{Standard}/91/47,94/{After the exchange}/47/91}{
+\node[anchor=west,font=\sffamily\bfseries\small,text=Slate] at (\x,-5){\title};
+\foreach \dx/\pair/\wt in {0/{TTT, TTC}/\leftmass,34/{TGT, TGC}/\rightmass}{
+\node[anchor=west,font=\ttfamily\small] at (\x+\dx,-13){\pair};
+\node[anchor=west,font=\sffamily\bfseries,text=Sea] at (\x+\dx,-19){\(2\times\wt\)};}
+\node[anchor=west,font=\sffamily\small] at (\x,-26){276 side-chain nucleons in total};}
+\draw[Sea,line width=1pt,-{Stealth[length=2.5mm]}] (76,-16)--(90,-16);
+\end{tikzpicture}
+\smallprint{Figure 2. A nucleon is a proton or neutron. We use the authors’ integer counts, with 41 for the proline side chain and zero for stop in the main convention.}
+
+The five classes contain 2, 9, 1, 5 and 3 amino acids with 1, 2, 3, 4 and 6 codons, respectively. Their permutations give \(2!\,9!\,1!\,5!\,3!=\nUniverse\) equally weighted tables, including the observed one.
+
+\sub{Three of seven equalities hold in every table}
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{2013 figure} & \textbf{What the permutation preserves} & \textbf{Result}\\
+\midrule
+6b & Codon-weighted total and fixed stop positions & Always true\\
+7b & Number of smaller groups per amino acid class & Always true\\
+D1 & Weighted totals under the peptide convention & Always true\\
+5a, 5b, 8a, 8b & The individual comparisons can change & \nSevenHits{} pass all four\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+\panel{Sea}{What this explains}{The three identities add no evidence once these constraints are fixed. Their invariance does not establish that evolution had to produce the exact observed codon counts. That stronger biological claim remains open.}
+
+\sub{Why algebra alone cannot justify multiplication}
+The four varying equalities hold together in \(4/522\,547\,200\) tables, or \(7.65\times10^{-9}\). Multiplying their individual frequencies gives \(2.06\times10^{-11}\), about 370 times smaller. Algebraically separate equations can share statistical information.
+
+\smallprint{This example concerns our fixed comparisons. The 2013 paper searches 160 possible balances and multiplies three aggregate frequencies. The factor of 370 cannot be transferred to that calculation.}

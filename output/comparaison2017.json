@@ -1,0 +1,68 @@
+[
+  {
+    "acceptation": 0.9850751804296874,
+    "fortes_entieres": 3.59498019498779,
+    "toutes_fortes": 0.6519137109964094,
+    "entieres": 7.936792340524365,
+    "huit": 0.2425606136276317,
+    "n": 5000000,
+    "score": 35,
+    "arrondi": 33,
+    "score25": 663,
+    "score20": 6746,
+    "entieres_mc": 7.9358004,
+    "huit_mc": 0.2427794,
+    "ic95": [
+      4.875761171586892e-06,
+      9.735292159380985e-06
+    ],
+    "n_sensibilite": 1000000,
+    "initial": 7,
+    "miroirs": 1,
+    "centre": 7
+  },
+  {
+    "acceptation": 0.9999672809151372,
+    "fortes_entieres": 0.3749392282557775,
+    "toutes_fortes": 7.56217163666736e-05,
+    "entieres": 4.749760404422798,
+    "huit": 0.03647474564774952,
+    "n": 5000000,
+    "score": 47,
+    "arrondi": 47,
+    "score25": 257,
+    "score20": 1599,
+    "entieres_mc": 4.7497416,
+    "huit_mc": 0.036441,
+    "ic95": [
+      6.906774352852787e-06,
+      1.2499987893049149e-05
+    ],
+    "n_sensibilite": 1000000,
+    "initial": 11,
+    "miroirs": 6,
+    "centre": 11
+  },
+  {
+    "acceptation": 0.9854808124647909,
+    "fortes_entieres": 3.5698422660200304,
+    "toutes_fortes": 0.6338160915383193,
+    "entieres": 7.887738202976758,
+    "huit": 0.24068216310696544,
+    "n": 5000000,
+    "score": 46,
+    "arrondi": 46,
+    "score25": 816,
+    "score20": 8063,
+    "entieres_mc": 7.8877602,
+    "huit_mc": 0.2408302,
+    "ic95": [
+      6.735563907962357e-06,
+      1.2271491896056502e-05
+    ],
+    "n_sensibilite": 1000000,
+    "initial": 8,
+    "miroirs": 4,
+    "centre": 8
+  }
+]

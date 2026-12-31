@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trois fois 333 · Laboratoire du code génétique</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153333;font:16px/1.5 system-ui,sans-serif}
+main{width:min(100% - 32px,1020px);margin:32px auto}header,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #879990;padding-bottom:12px}small,.tag{font:bold 12px/1.6 monospace;letter-spacing:1px;text-transform:uppercase}
+h1{font:normal clamp(38px,5vw,62px)/1.07 Georgia;margin:26px 0 8px;letter-spacing:-1px}
+h2{font:normal 28px Georgia;margin:0}p{margin:8px 0 18px;max-width:84ch}a{color:#075c58}
+nav{justify-content:flex-start;background:#143d3b;color:white;padding:16px;border-radius:12px 12px 0 0}
+button,select{cursor:pointer;border:1px solid #b1c7bb;padding:9px 13px;border-radius:6px;color:#143d3b;background:#fff;font:inherit}
+button:hover{background:#e2eee8}button:disabled{opacity:.5;cursor:default}#shuffle{background:#ffcf80;border-color:#ffcf80}
+#status{margin-left:auto;font-size:14px}.sheet{background:white;border:1px solid #c8d3c9;border-top:none;padding:20px;border-radius:0 0 12px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0}.card{padding:10px 14px;background:#eef5f1;border-radius:8px;border-top:3px solid #1b7c73}
+.card b{font:36px Georgia}.card .row{padding-bottom:6px}.num{font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:4px 8px}
+th:first-child,td:first-child{text-align:left}th{font-size:13px;font-weight:600;color:#54716b}
+td{font:15px monospace}tr:nth-child(4) td{border-top:1px dashed #85a79b}.equation{background:#fff0d6;padding:14px;text-align:center;border-radius:7px;font:24px Georgia;color:#74431a}
+details{margin-top:12px}summary{cursor:pointer;color:#115e58;font-weight:600}code{overflow-wrap:anywhere;white-space:normal}section{margin:26px 0}
+.note{font-size:14px;color:#42605d;margin:8px 0}.counts{background:#fff;border-radius:10px}.counts td,.counts th{padding:10px 14px;font:inherit;border-bottom:1px solid #dfe5de}.counts th{font-weight:600}
+@media(max-width:700px){.grid{grid-template-columns:1fr}#status{margin:0}.sheet{padding:12px}.counts td,.counts th{font-size:13px;padding:8px 5px}main{margin:18px auto}.equation{font-size:20px}}
+</style>
+<main>
+<header><small>Code génétique &nbsp; / &nbsp; Expérience 01</small><a href="https://arxiv.org/pdf/1303.6739#page=5">Source · Figure 5b ↗</a></header>
+<h1>Trois fois 333</h1>
+<p>Parmi les 36 codons qui comportent exactement deux bases identiques, peut-on former trois groupes de six pesant chacun 333 nucléons, avec exactement 999 nucléons pour les 18 codons restants&nbsp;?</p>
+<nav><button id="real">Code standard</button><select id="mode" aria-label="Découpage des témoins"><option value="flex">Nouveaux découpages</option><option value="strict">Découpage original</option></select><button id="shuffle">Autre code témoin ↻</button><span id="status" aria-live="polite"></span></nav>
+<div class="sheet">
+<div class="row"><h2 id="title"></h2><span class="tag" id="rule"></span></div>
+<p class="note">Chaque ligne donne le codon, l’acide aminé (AA) et le nombre de nucléons de sa chaîne latérale. L’astérisque désigne un arrêt. Chaque bloc de trois lignes forme un paquet.</p>
+<div class="grid" id="cards"></div><div class="equation" id="eq"></div>
+<details><summary>Vérifier la somme des 18 codons restants</summary><div id="rest" class="grid"></div></details>
+<details><summary>Voir les substitutions du code et les 64 affectations</summary><p id="diff"></p><code id="mapping"></code><p class="note">Ordre lexicographique selon T, C, A, G à chaque position. Les substitutions sont simultanées.</p></details>
+</div>
+<section><h2>Quelle liberté de choix&nbsp;?</h2>
+<p>Les témoins conservent les codons d’arrêt et la structure des groupes synonymes. On échange les acides aminés ayant le même nombre de codons. En comptant le code standard, cela donne exactement <strong>522 547 200</strong> codes.</p>
+<table class="counts"><thead><tr><th>Découpage</th><th>Codes réussis</th><th>Fréquence</th></tr></thead><tbody>
+<tr><td>Figure 5b, groupes fixés</td><td>288</td><td>1 sur 1 814 400</td></tr>
+<tr><td>18 variantes de même forme</td><td>288</td><td>1 sur 1 814 400</td></tr>
+<tr><td>Paquets recombinés</td><td>16 432</td><td>≈ 1 sur 31 801</td></tr></tbody></table>
+<p>Un paquet fixe la base répétée et la position de la base isolée. La figure originale regroupe les AA adjacents, les GG adjacents et les palindromes de forme A_A ou G_G. Les 18 variantes changent la paire de bases et la position réservée aux motifs communs. La recherche élargie autorise toutes les façons d’associer six des douze paquets en trois paires disjointes.</p>
+<p><strong>Le motif reste rare.</strong> L’élargissement multiplie sa fréquence par 57. Ce résultat porte uniquement sur la figure 5b. Le découpage élargi peut être moins simple que celui des auteurs.</p>
+<p class="note">Le bouton pioche exclusivement parmi les réussites préalablement dénombrées. Les témoins affichés excluent le code standard. Le menu sépare les 287 autres réussites du découpage original et les 16 144 réussites supplémentaires. Un seul découpage est affiché par code. Les codes sont fictifs et leur viabilité n’est pas évaluée.</p>
+</section>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),nf=n=>n.toLocaleString('fr-FR');
+const pools={strict:[],flex:[]};
+data.rows.forEach((r,i)=>{if(i)pools[r.slice(1).join()==data.fixed.join()?'strict':'flex'].push(i)});
+let current=0;
+function table(codons,map,label){
+ const list=codons.map(c=>{const a=map[data.codons.indexOf(c)];return [c,a,data.mass[data.aa.indexOf(a)]]});
+ const sum=list.reduce((s,r)=>s+r[2],0);
+ return {sum,html:'<div class="card"><div class="row"><small>'+label+'</small><b>'+sum+'</b></div><table><thead><tr><th>Codon</th><th>AA</th><th>Nucléons</th></tr></thead><tbody>'+list.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+}
+function show(i){
+ current=i;
+ const [letters,...ids]=data.rows[i],subst=letters+'*',map=[...data.code].map(a=>subst[data.aa.indexOf(a)]).join('');
+ const used=ids.flatMap(j=>data.pairs[j]),left=data.packets.filter((_,k)=>!used.includes(k)).flat();
+ const groups=ids.map((j,k)=>table(data.pairs[j].flatMap(h=>data.packets[h]),map,'Groupe '+(k+1)));
+ const rest=[0,6,12].map((j,k)=>table(left.slice(j,j+6),map,'Reste '+(k+1)));
+ el('title').textContent=i?'Code témoin nº '+nf(i):'Code génétique standard';
+ el('rule').textContent=ids.join()==data.fixed.join()?'Groupes de la figure 5b':'Paquets recombinés';
+ el('cards').innerHTML=groups.map(t=>t.html).join('');
+ el('rest').innerHTML=rest.map(t=>t.html).join('');
+ el('eq').textContent=groups.map(t=>t.sum).join(' + ')+' = '+groups.reduce((s,t)=>s+t.sum,0)+' = '+rest.reduce((s,t)=>s+t.sum,0)+' (reste)';
+ el('mapping').textContent=map;
+ el('diff').textContent=[...subst].map((a,k)=>a==data.aa[k]?'':data.aa[k]+' → '+a).filter(Boolean).join('  ·  ')||'Aucune substitution';
+ el('status').textContent=nf(pools[el('mode').value].length)+' témoins disponibles';
+ el('real').disabled=!i;
+}
+function pick(){const pool=pools[el('mode').value];let i=current;while(i===current)i=pool[Math.floor(Math.random()*pool.length)];show(i)}
+el('shuffle').onclick=pick;el('mode').onchange=pick;el('real').onclick=()=>show(0);show(0);
+</script></html>

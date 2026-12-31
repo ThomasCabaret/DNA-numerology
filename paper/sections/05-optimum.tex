@@ -1,0 +1,45 @@
+\heading{04}{A LOCAL SEARCH}{Why does TGA win?}
+\lead{The 2017 drawing groups synonymous codons with the same first two letters. It orders those groups by size and side-chain nucleon count, then reads the first and second letters as strings. Symmetries earn points.\src{2,3}}
+
+\sub{From 1,240 changes to one possible location}
+Give one codon a different meaning while retaining all twenty amino acids and at least one stop. ATG and TGG are the only codons for methionine and tryptophan respectively. That leaves 62 positions with 20 alternative meanings each.
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+\foreach \x/\title/\a/\b/\c/\d in {0/{A split family}/TGT/TGC/TGA/TGG,88/{After TGA joins cysteine}/TGT/TGC/TGA/TGG}{
+\node[anchor=west,font=\sffamily\bfseries\small] at (\x,-3){\title};
+\foreach \i/\code in {0/\a,1/\b,2/\c,3/\d}{
+\pgfmathtruncatemacro{\idx}{\i}
+\def\shade{Sea}
+\ifnum\idx=2 \ifnum\x=0 \def\shade{Rust}\fi\fi
+\ifnum\idx=3 \def\shade{Blue}\fi
+\fill[\shade!10,rounded corners=1.5pt] (\x+19*\i,-8) rectangle ++(18,-10);
+\node[text=\shade,font=\ttfamily\bfseries] at (\x+19*\i+9,-13){\code};
+}
+}
+\foreach \x/\width/\c/\t in {0/37/Sea/Cys,38/18/Rust/Stop,57/18/Blue/Trp,88/56/Sea/Cys,145/18/Blue/Trp}{
+\draw[\c,line width=.9pt] (\x,-19.5)--++(\width,0);
+\node[text=\c,font=\sffamily\bfseries\small] at (\x+\width/2,-24){\t};}
+\draw[Slate,-{Stealth[length=2mm]}] (77,-13)--(86,-13);
+\end{tikzpicture}
+\smallprint{Figure 3. The TG family changes from groups of sizes 2, 1, 1 to groups of sizes 3, 1. This second arrangement occurs naturally in the euplotid nuclear code.\src{4,7}}
+
+\panel{Sea}{A short proof}{Changing TGT or TGC to the same new meaning gives identical group sizes and identical prefixes. The drawing cannot distinguish these two edits. This applies to every group with two or more members. A unique winner must therefore come from a singleton. Of the three singletons ATG, TGG and TGA, only TGA can change under our rule.}
+
+\sub{The destination and score still matter}
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lr@{}}
+\toprule
+\textbf{Meaning of TGA} & \textbf{Effect on the drawing} & \textbf{Score}\\
+\midrule
+Stop & Standard table & 14.06\\
+Tryptophan & Best alternative to cysteine & 16.98\\
+\fact{Sea}{Cysteine} & Unique maximum across all changes & \fact{Sea}{30.49}\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+Across all 1,240 changes we find just 17 distinct scores to eight decimal places. That count also cannot be used as a number of independent tests.
+
+\sub{What the comparison allows}
+Every table receives the same list of mathematical choices. Some of these changes may be biologically impossible. The experiment asks how much the score can improve through selection alone.
+
+\smallprint{Historical check. A 1989 text already assigns TGA to cysteine and cites earlier work.\src{6} The observation in Euplotes followed in 1991.\src{7} The assignment predates that report. We found no basis for treating it as a specific prediction about this organism.}

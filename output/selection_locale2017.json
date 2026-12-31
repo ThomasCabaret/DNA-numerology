@@ -1,0 +1,410 @@
+{
+  "tMS": {
+    "n": 4872,
+    "succes": 9,
+    "strictement_superieur": 7,
+    "succes_nucleons": 2,
+    "optimum_unique": 1861,
+    "ecart_reel": 13.509813148327758,
+    "ecart_au_moins_egal": 29,
+    "deux_criteres": 8,
+    "quantiles": [
+      13.36806903653822,
+      20.045130907960587,
+      26.400041501814272,
+      33.245194000201145,
+      36.98055696443447
+    ],
+    "TGA": 9,
+    "stop": 9,
+    "TGA_TGY": 9,
+    "details": [
+      {
+        "index": 0,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+        "score": 30.49028846800929,
+        "second": 16.98047531968153,
+        "arith": [
+          4,
+          1,
+          1
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 3688,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+        "score": 30.49028846800929,
+        "second": 16.98047531968153,
+        "arith": [
+          4,
+          1,
+          1
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 148360,
+        "table": "YYLLSSSSFF**CC*WLLLLPPPPHHNNRRRRIIIMVVVVDDEESSRRAAAATTTTQQKKGGGG",
+        "score": 30.980517184030024,
+        "second": 17.90961724403174,
+        "arith": [
+          0,
+          1,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 226740,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 241406,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 272726,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 280366,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 605764,
+        "table": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+        "score": 36.98055696443447,
+        "second": 23.47070200601281,
+        "arith": [
+          1,
+          0,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 675552,
+        "table": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+        "score": 36.98055696443447,
+        "second": 23.47070200601281,
+        "arith": [
+          1,
+          0,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      }
+    ]
+  },
+  "MS": {
+    "n": 21998,
+    "succes": 19,
+    "strictement_superieur": 16,
+    "succes_nucleons": 2,
+    "optimum_unique": 7036,
+    "ecart_reel": 13.509813148327758,
+    "ecart_au_moins_egal": 62,
+    "deux_criteres": 14,
+    "quantiles": [
+      12.980453372662557,
+      18.65810852616965,
+      24.980477403625578,
+      30.00005975198855,
+      36.98055696443447
+    ],
+    "TGA": 19,
+    "stop": 19,
+    "TGA_TGY": 19,
+    "details": [
+      {
+        "index": 0,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+        "score": 30.49028846800929,
+        "second": 16.98047531968153,
+        "arith": [
+          4,
+          1,
+          1
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 10614,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+        "score": 30.49028846800929,
+        "second": 16.98047531968153,
+        "arith": [
+          4,
+          1,
+          1
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 380189,
+        "table": "YYLLSSSSFF**CC*WLLLLPPPPHHNNRRRRIIIMVVVVDDEESSRRAAAATTTTQQKKGGGG",
+        "score": 30.980517184030024,
+        "second": 17.90961724403174,
+        "arith": [
+          0,
+          1,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 521750,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 566067,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 680071,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 701265,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+        "score": 33.245194000201145,
+        "second": 19.735380851873387,
+        "arith": [
+          1,
+          4,
+          3
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1540506,
+        "table": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+        "score": 36.98055696443447,
+        "second": 23.47070200601281,
+        "arith": [
+          1,
+          0,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1540593,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEVVVV",
+        "score": 33.73544362126883,
+        "second": 20.225588662847173,
+        "arith": [
+          1,
+          1,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1623742,
+        "table": "FFSSLLLLNN**CC*MSSSSAAAAKKDDRRRRIIIWVVVVHHYYLLRRTTTTPPPPQQEEGGGG",
+        "score": 30.89029216485398,
+        "second": 14.890246186871988,
+        "arith": [
+          1,
+          4,
+          0
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1639144,
+        "table": "FFSSLLLLNN**CC*MSSSSAAAADDKKRRRRIIIWVVVVHHYYLLRRTTTTPPPPQQEEGGGG",
+        "score": 30.89029216485398,
+        "second": 14.890246186871988,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1767236,
+        "table": "FFSSLLLLNN**CC*MSSSSAAAAKKDDRRRRIIIWVVVVHHYYLLRRTTTTPPPPEEQQGGGG",
+        "score": 30.89029216485398,
+        "second": 14.890246186871988,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1768249,
+        "table": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+        "score": 36.98055696443447,
+        "second": 23.47070200601281,
+        "arith": [
+          1,
+          0,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1768343,
+        "table": "FFLLSSSSYY**CC*WLLLLPPPPKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDVVVV",
+        "score": 33.73544362126883,
+        "second": 20.225588662847173,
+        "arith": [
+          1,
+          1,
+          4
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 1799261,
+        "table": "FFSSLLLLNN**CC*MSSSSAAAADDKKRRRRIIIWVVVVHHYYLLRRTTTTPPPPEEQQGGGG",
+        "score": 30.89029216485398,
+        "second": 14.890246186871988,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>C",
+        "nb": 1
+      },
+      {
+        "index": 4148556,
+        "table": "HHLLRRRREE**KK*MLLLLPPPPNNYYSSSSIIIWGGGGDDFFRRSSTTTTVVVVQQCCAAAA",
+        "score": 31.24517616681567,
+        "second": 18.122978682363577,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>K",
+        "nb": 1
+      },
+      {
+        "index": 4297951,
+        "table": "HHLLRRRRDD**KK*MLLLLPPPPQQYYSSSSIIIWGGGGEEFFRRSSVVVVAAAANNCCTTTT",
+        "score": 30.49028846800929,
+        "second": 19.726233715702868,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>K",
+        "nb": 1
+      },
+      {
+        "index": 4303576,
+        "table": "HHLLRRRRDD**KK*MLLLLVVVVNNCCSSSSIIIWGGGGEEFFRRSSTTTTPPPPQQYYAAAA",
+        "score": 31.24517616681567,
+        "second": 20.48112141450925,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>K",
+        "nb": 1
+      },
+      {
+        "index": 4303710,
+        "table": "HHLLRRRRDD**KK*MLLLLVVVVNNCCSSSSIIIWGGGGEEFFRRSSAAAAPPPPQQYYTTTT",
+        "score": 33.245194000201145,
+        "second": 22.481139247894724,
+        "arith": [
+          0,
+          4,
+          0
+        ],
+        "changement": "TGA>K",
+        "nb": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,3965 @@
+{
+  "standard": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+  "figures": {
+    "5a": 703,
+    "5b": 999,
+    "6b": 10212,
+    "7b": 1110,
+    "8a": 814,
+    "8b": 654,
+    "D1": 3412
+  },
+  "rumer": [
+    8,
+    4,
+    4
+  ],
+  "ideogram": {
+    "strings": [
+      "GGTCGACC",
+      "GCCCTCTG",
+      "TATATAGCAGCTATAT",
+      "GTAGTAAAAAATGATG"
+    ],
+    "score": 34.666666666666664
+  },
+  "product": 2.3969999999999998e-14,
+  "packets": {
+    "T1": [
+      "CTT",
+      "ATT",
+      "GTT"
+    ],
+    "T2": [
+      "TCT",
+      "TAT",
+      "TGT"
+    ],
+    "T3": [
+      "TTC",
+      "TTA",
+      "TTG"
+    ],
+    "C1": [
+      "TCC",
+      "ACC",
+      "GCC"
+    ],
+    "C2": [
+      "CTC",
+      "CAC",
+      "CGC"
+    ],
+    "C3": [
+      "CCT",
+      "CCA",
+      "CCG"
+    ],
+    "A1": [
+      "TAA",
+      "CAA",
+      "GAA"
+    ],
+    "A2": [
+      "ATA",
+      "ACA",
+      "AGA"
+    ],
+    "A3": [
+      "AAT",
+      "AAC",
+      "AAG"
+    ],
+    "G1": [
+      "TGG",
+      "CGG",
+      "AGG"
+    ],
+    "G2": [
+      "GTG",
+      "GCG",
+      "GAG"
+    ],
+    "G3": [
+      "GGT",
+      "GGC",
+      "GGA"
+    ]
+  },
+  "original": {
+    "code": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+    "groups": [
+      {
+        "codons": [
+          "TAA",
+          "CAA",
+          "GAA",
+          "AAT",
+          "AAC",
+          "AAG"
+        ],
+        "aa": "*QENNK",
+        "masses": [
+          0,
+          72,
+          73,
+          58,
+          58,
+          72
+        ]
+      },
+      {
+        "codons": [
+          "TGG",
+          "CGG",
+          "AGG",
+          "GGT",
+          "GGC",
+          "GGA"
+        ],
+        "aa": "WRRGGG",
+        "masses": [
+          130,
+          100,
+          100,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "codons": [
+          "ATA",
+          "ACA",
+          "AGA",
+          "GTG",
+          "GCG",
+          "GAG"
+        ],
+        "aa": "ITRVAE",
+        "masses": [
+          57,
+          45,
+          100,
+          43,
+          15,
+          73
+        ]
+      }
+    ],
+    "total": 333
+  },
+  "libre": {
+    "n": 200000,
+    "seed": 201303,
+    "balances": [
+      488,
+      327,
+      69,
+      36,
+      330,
+      693,
+      64
+    ],
+    "histogram": [
+      198005,
+      1983,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": {
+      "fixe2": 6,
+      "fixe3": 0,
+      "fixe_complet": 0,
+      "fixe_moities": 1,
+      "double": 83399,
+      "double6": 7356,
+      "moities": 194,
+      "triple": 931,
+      "triple6": 232
+    },
+    "examples": {
+      "double": [
+        {
+          "index": 2,
+          "code": "WWEEFFFFHH**MM*DEEEEIIIIRRSSQQQQGGGVLLLLPPTTFFQQAAAAKKKKYYNNCCCC",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "EGAWEEIIIGLQ",
+              "masses": [
+                73,
+                1,
+                15,
+                130,
+                73,
+                73,
+                57,
+                57,
+                57,
+                1,
+                57,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TAA",
+                "CAA",
+                "GAA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "FHM*SNPPTDQQ",
+              "masses": [
+                91,
+                81,
+                75,
+                0,
+                31,
+                58,
+                41,
+                41,
+                45,
+                59,
+                72,
+                72
+              ]
+            }
+          ],
+          "total": 666
+        },
+        {
+          "index": 3,
+          "code": "WWLLQQQQHH**EE*KLLLLAAAAMMFFCCCCRRRGSSSSYYIIQQCCTTTTNNNNPPDDVVVV",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "QHEWLLRSCVVV",
+              "masses": [
+                72,
+                81,
+                73,
+                130,
+                57,
+                57,
+                100,
+                31,
+                47,
+                43,
+                43,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "QSNLMCYYIKCC",
+              "masses": [
+                72,
+                31,
+                58,
+                57,
+                75,
+                47,
+                107,
+                107,
+                57,
+                72,
+                47,
+                47
+              ]
+            }
+          ],
+          "total": 777
+        },
+        {
+          "index": 5,
+          "code": "MMHHEEEELL**AA*NHHHHFFFFPPQQGGGGTTTYKKKKSSDDEEGGIIIIVVVVRRCCWWWW",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "ELAEKV",
+              "masses": [
+                73,
+                57,
+                15,
+                73,
+                72,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "FFFNGG",
+              "masses": [
+                91,
+                91,
+                91,
+                58,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 6,
+          "code": "NNPPGGGGSS**FF*EPPPPDDDDVVQQIIIIAAAHWWWWRRYYGGIIKKKKMMMMCCTTLLLL",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "GSFNPPPVIDDDRRY",
+              "masses": [
+                1,
+                31,
+                91,
+                58,
+                41,
+                41,
+                41,
+                43,
+                57,
+                59,
+                59,
+                59,
+                100,
+                100,
+                107
+              ]
+            },
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "GWM*QTAWIKMTLLL",
+              "masses": [
+                1,
+                130,
+                75,
+                0,
+                72,
+                45,
+                15,
+                130,
+                57,
+                72,
+                75,
+                45,
+                57,
+                57,
+                57
+              ]
+            }
+          ],
+          "total": 888
+        },
+        {
+          "index": 8,
+          "code": "EEAAGGGGVV**II*CAAAAMMMMTTSSHHHHQQQKYYYYRRWWGGHHDDDDPPPPNNLLFFFF",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "TCC",
+                "ACC",
+                "GCC",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "AQDEAAGYPDPL",
+              "masses": [
+                15,
+                72,
+                59,
+                73,
+                15,
+                15,
+                1,
+                107,
+                41,
+                59,
+                41,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "GVIATHMMM*SL",
+              "masses": [
+                1,
+                43,
+                57,
+                15,
+                45,
+                81,
+                75,
+                75,
+                75,
+                0,
+                31,
+                57
+              ]
+            }
+          ],
+          "total": 555
+        }
+      ],
+      "double6": [
+        {
+          "index": 5,
+          "code": "MMHHEEEELL**AA*NHHHHFFFFPPQQGGGGTTTYKKKKSSDDEEGGIIIIVVVVRRCCWWWW",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "ELAEKV",
+              "masses": [
+                73,
+                57,
+                15,
+                73,
+                72,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "FFFNGG",
+              "masses": [
+                91,
+                91,
+                91,
+                58,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 30,
+          "code": "RRCCPPPPSS**WW*FCCCCTTTTDDNNGGGGEEEQYYYYAAKKPPGGIIIIMMMMHHLLVVVV",
+          "groups": [
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "CDG*NL",
+              "masses": [
+                47,
+                59,
+                1,
+                0,
+                58,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "FGGVVV",
+              "masses": [
+                91,
+                1,
+                1,
+                43,
+                43,
+                43
+              ]
+            }
+          ],
+          "total": 222
+        },
+        {
+          "index": 57,
+          "code": "KKIIPPPPLL**NN*QIIIIFFFFTTRRWWWWSSSYHHHHEEGGPPWWMMMMDDDDAAVVCCCC",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "PLNMDV",
+              "masses": [
+                41,
+                57,
+                58,
+                75,
+                59,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "KIIEEG",
+              "masses": [
+                72,
+                57,
+                57,
+                73,
+                73,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 95,
+          "code": "TTLLWWWWII**AA*QLLLLCCCCVVKKEEEEGGGNRRRRPPMMWWEESSSSYYYYFFDDHHHH",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "WIA*KD",
+              "masses": [
+                130,
+                57,
+                15,
+                0,
+                72,
+                59
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "TLLGRE",
+              "masses": [
+                45,
+                57,
+                57,
+                1,
+                100,
+                73
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 105,
+          "code": "TTVVGGGGQQ**WW*DVVVVKKKKEESSCCCCRRRNHHHHYYFFGGCCIIIILLLLPPAAMMMM",
+          "groups": [
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "GHLYYF",
+              "masses": [
+                1,
+                81,
+                57,
+                107,
+                107,
+                91
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "KKKRHC",
+              "masses": [
+                72,
+                72,
+                72,
+                100,
+                81,
+                47
+              ]
+            }
+          ],
+          "total": 444
+        }
+      ],
+      "moities": [
+        {
+          "index": 78,
+          "code": "EEQQKKKKMM**II*LQQQQPPPPYYGGAAAACCCHWWWWSSNNKKAARRRRVVVVFFDDTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "QCREQQKWVPPP*GDTTT",
+              "masses": [
+                72,
+                47,
+                100,
+                73,
+                72,
+                72,
+                72,
+                130,
+                43,
+                41,
+                41,
+                41,
+                0,
+                1,
+                59,
+                45,
+                45,
+                45
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "KMIQYACWASSNLAARVD",
+              "masses": [
+                72,
+                75,
+                57,
+                72,
+                107,
+                15,
+                47,
+                130,
+                15,
+                31,
+                31,
+                58,
+                57,
+                15,
+                15,
+                100,
+                43,
+                59
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 4328,
+          "code": "MMPPTTTTEE**VV*RPPPPAAAASSKKIIIIDDDCQQQQGGWWTTIIFFFFNNNNHHYYLLLL",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "PDFMPPAAA*KYFNYLLL",
+              "masses": [
+                41,
+                59,
+                91,
+                75,
+                41,
+                41,
+                15,
+                15,
+                15,
+                0,
+                72,
+                107,
+                91,
+                58,
+                107,
+                57,
+                57,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "TEVTQNPSIDQIGGWRII",
+              "masses": [
+                45,
+                73,
+                43,
+                45,
+                72,
+                58,
+                41,
+                31,
+                57,
+                59,
+                72,
+                57,
+                1,
+                1,
+                130,
+                100,
+                57,
+                57
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 6753,
+          "code": "SSAADDDDRR**MM*GAAAAHHHHPPEETTTTLLLFVVVVNNIIDDTTQQQQKKKKWWCCYYYY",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "ALQDVKHHH*ECLVTNNI",
+              "masses": [
+                15,
+                57,
+                72,
+                59,
+                43,
+                72,
+                81,
+                81,
+                81,
+                0,
+                73,
+                47,
+                57,
+                43,
+                45,
+                58,
+                58,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "DRMSAAAPTGTTQKCYYY",
+              "masses": [
+                59,
+                100,
+                75,
+                31,
+                15,
+                15,
+                15,
+                41,
+                45,
+                1,
+                45,
+                45,
+                72,
+                72,
+                47,
+                107,
+                107,
+                107
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 7271,
+          "code": "TTGGCCCCYY**DD*EGGGGKKKKQQHHLLLLAAASNNNNRRWWCCLLPPPPFFFFIIMMVVVV",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "GAPCNFGQL*HMANLRRW",
+              "masses": [
+                1,
+                15,
+                41,
+                47,
+                58,
+                91,
+                1,
+                72,
+                57,
+                0,
+                81,
+                75,
+                15,
+                58,
+                57,
+                100,
+                100,
+                130
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "CYDTGGKKKELLPFMVVV",
+              "masses": [
+                47,
+                107,
+                59,
+                45,
+                1,
+                1,
+                72,
+                72,
+                72,
+                73,
+                57,
+                57,
+                41,
+                91,
+                75,
+                43,
+                43,
+                43
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 10842,
+          "code": "WWDDTTTTPP**FF*EDDDDIIIIRRHHLLLLKKKYCCCCNNQQTTLLGGGGMMMMAAVVSSSS",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "AAT",
+                "AAC",
+                "AAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "DKGWDDTCMIIINNQSSS",
+              "masses": [
+                59,
+                72,
+                1,
+                130,
+                59,
+                59,
+                45,
+                47,
+                75,
+                57,
+                57,
+                57,
+                58,
+                58,
+                72,
+                31,
+                31,
+                31
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "TPFDRL*HVKCLELLGMV",
+              "masses": [
+                45,
+                41,
+                91,
+                59,
+                100,
+                57,
+                0,
+                81,
+                43,
+                72,
+                47,
+                57,
+                73,
+                57,
+                57,
+                1,
+                75,
+                43
+              ]
+            }
+          ],
+          "total": 999
+        }
+      ],
+      "triple": [
+        {
+          "index": 337,
+          "code": "GGVVDDDDYY**FF*PVVVVRRRRNNKKAAAAEEESHHHHWWMMDDAAQQQQTTTTLLIICCCC",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "DYFVNAPAA",
+              "masses": [
+                59,
+                107,
+                91,
+                43,
+                58,
+                15,
+                41,
+                15,
+                15
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "VEQGVVEHA",
+              "masses": [
+                43,
+                73,
+                72,
+                1,
+                43,
+                43,
+                73,
+                81,
+                15
+              ]
+            },
+            {
+              "codons": [
+                "TAA",
+                "CAA",
+                "GAA",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "*KIQTICCC",
+              "masses": [
+                0,
+                72,
+                57,
+                72,
+                45,
+                57,
+                47,
+                47,
+                47
+              ]
+            }
+          ],
+          "total": 444
+        },
+        {
+          "index": 776,
+          "code": "PPIICCCCDD**YY*HIIIIFFFFNNWWTTTTAAASGGGGLLRRCCTTEEEEQQQQMMVVKKKK",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "CDYCGQ",
+              "masses": [
+                47,
+                59,
+                107,
+                47,
+                1,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IAEEQV",
+              "masses": [
+                57,
+                15,
+                73,
+                73,
+                72,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "INT*WV",
+              "masses": [
+                57,
+                58,
+                45,
+                0,
+                130,
+                43
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 819,
+          "code": "TTHHDDDDRR**II*EHHHHQQQQYYWWKKKKPPPVLLLLNNMMDDKKCCCCSSSSAAGGFFFF",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "DRIHYKCSG",
+              "masses": [
+                59,
+                100,
+                57,
+                81,
+                107,
+                72,
+                47,
+                31,
+                1
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "HPCQQQPLK",
+              "masses": [
+                81,
+                41,
+                47,
+                72,
+                72,
+                72,
+                41,
+                57,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "THH*WGEKK",
+              "masses": [
+                45,
+                81,
+                81,
+                0,
+                130,
+                1,
+                73,
+                72,
+                72
+              ]
+            }
+          ],
+          "total": 555
+        },
+        {
+          "index": 1122,
+          "code": "PPSSNNNNCC**TT*YSSSSMMMMQQRRKKKKDDDALLLLWWFFNNKKEEEEHHHHVVGGIIII",
+          "groups": [
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "NLHDLKIII",
+              "masses": [
+                58,
+                57,
+                81,
+                59,
+                57,
+                72,
+                57,
+                57,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "PSS*RGWWF",
+              "masses": [
+                41,
+                31,
+                31,
+                0,
+                100,
+                1,
+                130,
+                130,
+                91
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "SQKMMMEHG",
+              "masses": [
+                31,
+                72,
+                72,
+                75,
+                75,
+                75,
+                73,
+                81,
+                1
+              ]
+            }
+          ],
+          "total": 555
+        },
+        {
+          "index": 1244,
+          "code": "NNFFEEEEMM**QQ*PFFFFCCCCGGRRKKKKSSSDTTTTVVHHEEKKYYYYLLLLAAWWIIII",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "EMQFGKIII",
+              "masses": [
+                73,
+                75,
+                72,
+                91,
+                1,
+                72,
+                57,
+                57,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "FSYCCCPKK",
+              "masses": [
+                91,
+                31,
+                107,
+                47,
+                47,
+                47,
+                41,
+                72,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "NFFSTKVVH",
+              "masses": [
+                58,
+                91,
+                91,
+                31,
+                45,
+                72,
+                43,
+                43,
+                81
+              ]
+            }
+          ],
+          "total": 555
+        }
+      ],
+      "triple6": [
+        {
+          "index": 776,
+          "code": "PPIICCCCDD**YY*HIIIIFFFFNNWWTTTTAAASGGGGLLRRCCTTEEEEQQQQMMVVKKKK",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "CDYCGQ",
+              "masses": [
+                47,
+                59,
+                107,
+                47,
+                1,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IAEEQV",
+              "masses": [
+                57,
+                15,
+                73,
+                73,
+                72,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "INT*WV",
+              "masses": [
+                57,
+                58,
+                45,
+                0,
+                130,
+                43
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 2223,
+          "code": "TTPPNNNNII**FF*VPPPPLLLLWWDDHHHHRRRYCCCCGGSSNNHHQQQQAAAAEEMMKKKK",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG"
+              ],
+              "aa": "NIFTPP",
+              "masses": [
+                58,
+                57,
+                91,
+                45,
+                41,
+                41
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "PRQNCA",
+              "masses": [
+                41,
+                100,
+                72,
+                58,
+                47,
+                15
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "LLLQAM",
+              "masses": [
+                57,
+                57,
+                57,
+                72,
+                15,
+                75
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 2415,
+          "code": "VVLLKKKKYY**CC*RLLLLFFFFSSDDNNNNQQQAIIIIEEPPKKNNWWWWTTTTMMGGHHHH",
+          "groups": [
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "LSNQIN",
+              "masses": [
+                57,
+                31,
+                58,
+                72,
+                57,
+                58
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "VLLWTG",
+              "masses": [
+                43,
+                57,
+                57,
+                130,
+                45,
+                1
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "FFF*DG",
+              "masses": [
+                91,
+                91,
+                91,
+                0,
+                59,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 2446,
+          "code": "YYRRKKKKCC**WW*GRRRRQQQQIITTNNNNHHHLFFFFSSPPKKNNMMMMDDDDAAEEVVVV",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "QQQGNN",
+              "masses": [
+                72,
+                72,
+                72,
+                1,
+                58,
+                58
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "RIN*TE",
+              "masses": [
+                100,
+                57,
+                58,
+                0,
+                45,
+                73
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "HFNSSP",
+              "masses": [
+                81,
+                91,
+                58,
+                31,
+                31,
+                41
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 3389,
+          "code": "TTSSDDDDLL**AA*FSSSSPPPPYYEEKKKKQQQWCCCCMMNNDDKKVVVVHHHHIIGGRRRR",
+          "groups": [
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG"
+              ],
+              "aa": "SYKPPP",
+              "masses": [
+                31,
+                107,
+                72,
+                41,
+                41,
+                41
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCC",
+                "ACC",
+                "GCC"
+              ],
+              "aa": "SQVDCH",
+              "masses": [
+                31,
+                72,
+                43,
+                59,
+                47,
+                81
+              ]
+            },
+            {
+              "codons": [
+                "AAT",
+                "AAC",
+                "AAG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "MMNVHG",
+              "masses": [
+                75,
+                75,
+                58,
+                43,
+                81,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ]
+    }
+  },
+  "contraint": {
+    "n": 200000,
+    "seed": 201304,
+    "balances": [
+      109,
+      391,
+      200000,
+      200000,
+      749,
+      1088,
+      200000
+    ],
+    "histogram": [
+      0,
+      0,
+      0,
+      197676,
+      2311,
+      13,
+      0,
+      0
+    ],
+    "events": {
+      "fixe2": 56,
+      "fixe3": 5,
+      "fixe_complet": 0,
+      "fixe_moities": 1,
+      "double": 88304,
+      "double6": 14966,
+      "triple": 1718,
+      "triple6": 1139,
+      "moities": 716,
+      "complet": 6
+    },
+    "examples": {
+      "double": [
+        {
+          "index": 1,
+          "code": "NNLLRRRRDD**HH*WLLLLTTTTYYCCSSSSIIIMPPPPEEQQRRSSGGGGVVVVKKFFAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "LIGEEQ",
+              "masses": [
+                57,
+                57,
+                1,
+                73,
+                73,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "LYS*CF",
+              "masses": [
+                57,
+                107,
+                31,
+                0,
+                47,
+                91
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 7,
+          "code": "EESSRRRRQQ**CC*WSSSSPPPPHHDDLLLLIIIMGGGGYYNNRRLLAAAAVVVVFFKKTTTT",
+          "groups": [
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TCC",
+                "ACC",
+                "GCC",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "ESSRGVIGLYYN",
+              "masses": [
+                73,
+                31,
+                31,
+                100,
+                1,
+                43,
+                57,
+                1,
+                57,
+                107,
+                107,
+                58
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "SHLPPPWLLAVK",
+              "masses": [
+                31,
+                81,
+                57,
+                41,
+                41,
+                41,
+                130,
+                57,
+                57,
+                15,
+                43,
+                72
+              ]
+            }
+          ],
+          "total": 666
+        },
+        {
+          "index": 8,
+          "code": "HHRRSSSSQQ**DD*MRRRRPPPPCCEELLLLIIIWVVVVKKNNSSLLAAAATTTTFFYYGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "RIARCLPPPATY",
+              "masses": [
+                100,
+                57,
+                15,
+                100,
+                47,
+                57,
+                41,
+                41,
+                41,
+                15,
+                45,
+                107
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "HRR*EYKKNGGG",
+              "masses": [
+                81,
+                100,
+                100,
+                0,
+                73,
+                107,
+                72,
+                72,
+                58,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 666
+        },
+        {
+          "index": 9,
+          "code": "QQRRSSSSHH**KK*MRRRRPPPPDDYYLLLLIIIWAAAAEECCSSLLVVVVTTTTNNFFGGGG",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "SHKRDL*YFVTF",
+              "masses": [
+                31,
+                81,
+                72,
+                100,
+                59,
+                57,
+                0,
+                107,
+                91,
+                43,
+                45,
+                91
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "QRRPPPEECMLL",
+              "masses": [
+                72,
+                100,
+                100,
+                41,
+                41,
+                41,
+                73,
+                73,
+                47,
+                75,
+                57,
+                57
+              ]
+            }
+          ],
+          "total": 777
+        },
+        {
+          "index": 11,
+          "code": "HHLLSSSSEE**FF*WLLLLGGGGNNQQRRRRIIIMTTTTDDKKSSRRVVVVPPPPYYCCAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "ITRVPC",
+              "masses": [
+                57,
+                45,
+                100,
+                43,
+                41,
+                47
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ],
+      "double6": [
+        {
+          "index": 1,
+          "code": "NNLLRRRRDD**HH*WLLLLTTTTYYCCSSSSIIIMPPPPEEQQRRSSGGGGVVVVKKFFAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "LIGEEQ",
+              "masses": [
+                57,
+                57,
+                1,
+                73,
+                73,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "LYS*CF",
+              "masses": [
+                57,
+                107,
+                31,
+                0,
+                47,
+                91
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 11,
+          "code": "HHLLSSSSEE**FF*WLLLLGGGGNNQQRRRRIIIMTTTTDDKKSSRRVVVVPPPPYYCCAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "ITRVPC",
+              "masses": [
+                57,
+                45,
+                100,
+                43,
+                41,
+                47
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 78,
+          "code": "HHRRSSSSCC**NN*WRRRRAAAAEEKKLLLLIIIMPPPPQQYYSSLLVVVVTTTTDDFFGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "RIVWLL",
+              "masses": [
+                100,
+                57,
+                43,
+                130,
+                57,
+                57
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "HRR*KF",
+              "masses": [
+                81,
+                100,
+                100,
+                0,
+                72,
+                91
+              ]
+            }
+          ],
+          "total": 444
+        },
+        {
+          "index": 98,
+          "code": "HHSSLLLLCC**EE*WSSSSTTTTYYDDRRRRIIIMPPPPKKNNLLRRGGGGVVVVFFQQAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "TTTIPR",
+              "masses": [
+                45,
+                45,
+                45,
+                57,
+                41,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TAA",
+                "CAA",
+                "GAA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "*DQKKN",
+              "masses": [
+                0,
+                59,
+                72,
+                72,
+                72,
+                58
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 105,
+          "code": "DDRRSSSSFF**EE*WRRRRTTTTHHQQLLLLIIIMVVVVYYKKSSLLPPPPAAAACCNNGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CCT",
+                "CCA",
+                "CCG"
+              ],
+              "aa": "RIPTTT",
+              "masses": [
+                100,
+                57,
+                41,
+                45,
+                45,
+                45
+              ]
+            },
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "SVAWLL",
+              "masses": [
+                31,
+                43,
+                15,
+                130,
+                57,
+                57
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ],
+      "triple": [
+        {
+          "index": 285,
+          "code": "FFLLSSSSKK**YY*WLLLLGGGGDDNNRRRRIIIMAAAAQQCCSSRRVVVVTTTTHHEEPPPP",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "SKYPPP",
+              "masses": [
+                31,
+                72,
+                107,
+                41,
+                41,
+                41
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IARVTE",
+              "masses": [
+                57,
+                15,
+                100,
+                43,
+                45,
+                73
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 307,
+          "code": "CCRRLLLLEE**FF*MRRRRTTTTHHDDSSSSIIIWVVVVQQYYLLSSAAAAGGGGKKNNPPPP",
+          "groups": [
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "CRRAGNPPP",
+              "masses": [
+                47,
+                100,
+                100,
+                15,
+                1,
+                58,
+                41,
+                41,
+                41
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "RIATTTMSS",
+              "masses": [
+                100,
+                57,
+                15,
+                45,
+                45,
+                45,
+                75,
+                31,
+                31
+              ]
+            },
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "LVGRHSIVS",
+              "masses": [
+                57,
+                43,
+                1,
+                100,
+                81,
+                31,
+                57,
+                43,
+                31
+              ]
+            }
+          ],
+          "total": 444
+        },
+        {
+          "index": 769,
+          "code": "YYSSRRRREE**FF*WSSSSPPPPHHKKLLLLIIIMGGGGNNDDRRLLVVVVTTTTCCQQAAAA",
+          "groups": [
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "YSSIGLVTQ",
+              "masses": [
+                107,
+                31,
+                31,
+                57,
+                1,
+                57,
+                43,
+                45,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "SIVSHL*KQ",
+              "masses": [
+                31,
+                57,
+                43,
+                31,
+                81,
+                57,
+                0,
+                72,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "TCC",
+                "ACC",
+                "GCC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "RGTPPPNND",
+              "masses": [
+                100,
+                1,
+                45,
+                41,
+                41,
+                41,
+                58,
+                58,
+                59
+              ]
+            }
+          ],
+          "total": 444
+        },
+        {
+          "index": 1095,
+          "code": "CCLLSSSSKK**EE*WLLLLAAAAQQYYRRRRIIIMPPPPNNHHSSRRVVVVGGGGDDFFTTTT",
+          "groups": [
+            {
+              "codons": [
+                "TAA",
+                "CAA",
+                "GAA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "*YFTTT",
+              "masses": [
+                0,
+                107,
+                91,
+                45,
+                45,
+                45
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCT",
+                "TAT",
+                "TGT"
+              ],
+              "aa": "LIVSKE",
+              "masses": [
+                57,
+                57,
+                43,
+                31,
+                72,
+                73
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IPRVGF",
+              "masses": [
+                57,
+                41,
+                100,
+                43,
+                1,
+                91
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 1551,
+          "code": "YYLLSSSSKK**FF*WLLLLTTTTCCHHRRRRIIIMPPPPDDQQSSRRAAAAVVVVNNEEGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "TTTIPR",
+              "masses": [
+                45,
+                45,
+                45,
+                57,
+                41,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC"
+              ],
+              "aa": "LIALCR",
+              "masses": [
+                57,
+                57,
+                15,
+                57,
+                47,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "WRRGGG",
+              "masses": [
+                130,
+                100,
+                100,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ],
+      "triple6": [
+        {
+          "index": 285,
+          "code": "FFLLSSSSKK**YY*WLLLLGGGGDDNNRRRRIIIMAAAAQQCCSSRRVVVVTTTTHHEEPPPP",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "SKYPPP",
+              "masses": [
+                31,
+                72,
+                107,
+                41,
+                41,
+                41
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IARVTE",
+              "masses": [
+                57,
+                15,
+                100,
+                43,
+                45,
+                73
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 1095,
+          "code": "CCLLSSSSKK**EE*WLLLLAAAAQQYYRRRRIIIMPPPPNNHHSSRRVVVVGGGGDDFFTTTT",
+          "groups": [
+            {
+              "codons": [
+                "TAA",
+                "CAA",
+                "GAA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "*YFTTT",
+              "masses": [
+                0,
+                107,
+                91,
+                45,
+                45,
+                45
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCT",
+                "TAT",
+                "TGT"
+              ],
+              "aa": "LIVSKE",
+              "masses": [
+                57,
+                57,
+                43,
+                31,
+                72,
+                73
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "IPRVGF",
+              "masses": [
+                57,
+                41,
+                100,
+                43,
+                1,
+                91
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 1551,
+          "code": "YYLLSSSSKK**FF*WLLLLTTTTCCHHRRRRIIIMPPPPDDQQSSRRAAAAVVVVNNEEGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "TTTIPR",
+              "masses": [
+                45,
+                45,
+                45,
+                57,
+                41,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC"
+              ],
+              "aa": "LIALCR",
+              "masses": [
+                57,
+                57,
+                15,
+                57,
+                47,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "WRRGGG",
+              "masses": [
+                130,
+                100,
+                100,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 1670,
+          "code": "YYSSLLLLQQ**EE*WSSSSAAAANNFFRRRRIIIMTTTTHHKKLLRRVVVVPPPPDDCCGGGG",
+          "groups": [
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "ITRVPC",
+              "masses": [
+                57,
+                45,
+                100,
+                43,
+                41,
+                47
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCT",
+                "TAT",
+                "TGT"
+              ],
+              "aa": "SIVLQE",
+              "masses": [
+                31,
+                57,
+                43,
+                57,
+                72,
+                73
+              ]
+            },
+            {
+              "codons": [
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "WRRGGG",
+              "masses": [
+                130,
+                100,
+                100,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 1737,
+          "code": "CCSSLLLLEE**DD*WSSSSGGGGKKYYRRRRIIIMTTTTNNHHLLRRVVVVAAAAFFQQPPPP",
+          "groups": [
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "SKRVAQ",
+              "masses": [
+                31,
+                72,
+                100,
+                43,
+                15,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "SIVITR",
+              "masses": [
+                31,
+                57,
+                43,
+                57,
+                45,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ],
+      "moities": [
+        {
+          "index": 296,
+          "code": "DDSSLLLLHH**QQ*WSSSSPPPPNNEERRRRIIIMAAAAYYFFLLRRGGGGTTTTKKCCVVVV",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "SIGDSSSNRPPPIARYYF",
+              "masses": [
+                31,
+                57,
+                1,
+                59,
+                31,
+                31,
+                31,
+                58,
+                100,
+                41,
+                41,
+                41,
+                57,
+                15,
+                100,
+                107,
+                107,
+                91
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "LHQLAT*ECWRRGTCVVV",
+              "masses": [
+                57,
+                81,
+                72,
+                57,
+                15,
+                45,
+                0,
+                73,
+                47,
+                130,
+                100,
+                100,
+                1,
+                45,
+                47,
+                43,
+                43,
+                43
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 876,
+          "code": "HHSSRRRRQQ**FF*MSSSSTTTTNNCCLLLLIIIWVVVVEEKKRRLLPPPPGGGGYYDDAAAA",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG"
+              ],
+              "aa": "SIPHSSTTT*CDIVLEEK",
+              "masses": [
+                31,
+                57,
+                41,
+                81,
+                31,
+                31,
+                45,
+                45,
+                45,
+                0,
+                47,
+                59,
+                57,
+                43,
+                57,
+                73,
+                73,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "RQFRVGSNLMLLPGDAAA",
+              "masses": [
+                100,
+                72,
+                91,
+                100,
+                43,
+                1,
+                31,
+                58,
+                57,
+                75,
+                57,
+                57,
+                41,
+                1,
+                59,
+                15,
+                15,
+                15
+              ]
+            }
+          ],
+          "total": 888
+        },
+        {
+          "index": 2549,
+          "code": "FFRRLLLLKK**EE*WRRRRPPPPDDHHSSSSIIIMTTTTYYNNLLSSGGGGAAAAQQCCVVVV",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CTC",
+                "CAC",
+                "CGC",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "RIGLTARDSITSYYNVVV",
+              "masses": [
+                100,
+                57,
+                1,
+                57,
+                45,
+                15,
+                100,
+                59,
+                31,
+                57,
+                45,
+                31,
+                107,
+                107,
+                58,
+                43,
+                43,
+                43
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "LKEFRRPPP*HCWSSGAC",
+              "masses": [
+                57,
+                72,
+                73,
+                91,
+                100,
+                100,
+                41,
+                41,
+                41,
+                0,
+                81,
+                47,
+                130,
+                31,
+                31,
+                1,
+                15,
+                47
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 2582,
+          "code": "YYLLSSSSQQ**NN*WLLLLTTTTCCFFRRRRIIIMVVVVDDEESSRRAAAAPPPPKKHHGGGG",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCT",
+                "TAT",
+                "TGT",
+                "CTC",
+                "CAC",
+                "CGC",
+                "TAA",
+                "CAA",
+                "GAA",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "LIASQNLCR*FHWRRGGG",
+              "masses": [
+                57,
+                57,
+                15,
+                31,
+                72,
+                58,
+                57,
+                47,
+                100,
+                0,
+                91,
+                81,
+                130,
+                100,
+                100,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "codons": [
+                "TTC",
+                "TTA",
+                "TTG",
+                "TCC",
+                "ACC",
+                "GCC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "ATA",
+                "ACA",
+                "AGA",
+                "AAT",
+                "AAC",
+                "AAG",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "YLLSVPTTTIVRDDEAPH",
+              "masses": [
+                107,
+                57,
+                57,
+                31,
+                43,
+                41,
+                45,
+                45,
+                45,
+                57,
+                43,
+                100,
+                59,
+                59,
+                73,
+                15,
+                41,
+                81
+              ]
+            }
+          ],
+          "total": 999
+        },
+        {
+          "index": 3725,
+          "code": "HHRRLLLLNN**FF*WRRRRAAAACCDDSSSSIIIMVVVVQQKKLLSSPPPPGGGGEEYYTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TTC",
+                "TTA",
+                "TTG",
+                "CTC",
+                "CAC",
+                "CGC",
+                "CCT",
+                "CCA",
+                "CCG",
+                "TAA",
+                "CAA",
+                "GAA",
+                "ATA",
+                "ACA",
+                "AGA"
+              ],
+              "aa": "RIPHRRRCSAAA*DYIVS",
+              "masses": [
+                100,
+                57,
+                41,
+                81,
+                100,
+                100,
+                100,
+                47,
+                31,
+                15,
+                15,
+                15,
+                0,
+                59,
+                107,
+                57,
+                43,
+                31
+              ]
+            },
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TCC",
+                "ACC",
+                "GCC",
+                "AAT",
+                "AAC",
+                "AAG",
+                "TGG",
+                "CGG",
+                "AGG",
+                "GTG",
+                "GCG",
+                "GAG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "LNFLVGQQKWSSPGYTTT",
+              "masses": [
+                57,
+                58,
+                91,
+                57,
+                43,
+                1,
+                72,
+                72,
+                72,
+                130,
+                31,
+                31,
+                41,
+                1,
+                107,
+                45,
+                45,
+                45
+              ]
+            }
+          ],
+          "total": 999
+        }
+      ],
+      "complet": [
+        {
+          "index": 2582,
+          "code": "YYLLSSSSQQ**NN*WLLLLTTTTCCFFRRRRIIIMVVVVDDEESSRRAAAAPPPPKKHHGGGG",
+          "groups": [
+            {
+              "codons": [
+                "TCT",
+                "TAT",
+                "TGT",
+                "TAA",
+                "CAA",
+                "GAA"
+              ],
+              "aa": "SQN*FH",
+              "masses": [
+                31,
+                72,
+                58,
+                0,
+                91,
+                81
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC"
+              ],
+              "aa": "LIALCR",
+              "masses": [
+                57,
+                57,
+                15,
+                57,
+                47,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "TGG",
+                "CGG",
+                "AGG",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "WRRGGG",
+              "masses": [
+                130,
+                100,
+                100,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 52493,
+          "code": "YYLLSSSSDD**KK*WLLLLGGGGCCEERRRRIIIMPPPPNNQQSSRRAAAAVVVVHHFFTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC"
+              ],
+              "aa": "LIALCR",
+              "masses": [
+                57,
+                57,
+                15,
+                57,
+                47,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "IPRTTT",
+              "masses": [
+                57,
+                41,
+                100,
+                45,
+                45,
+                45
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 62357,
+          "code": "DDLLSSSSKK**EE*WLLLLGGGGQQCCRRRRIIIMPPPPFFYYSSRRVVVVAAAAHHNNTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "TCT",
+                "TAT",
+                "TGT"
+              ],
+              "aa": "LIVSKE",
+              "masses": [
+                57,
+                57,
+                43,
+                31,
+                72,
+                73
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "IPRTTT",
+              "masses": [
+                57,
+                41,
+                100,
+                45,
+                45,
+                45
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 81317,
+          "code": "KKLLSSSSDD**EE*WLLLLGGGGCCYYRRRRIIIMPPPPFFQQSSRRAAAAVVVVHHNNTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTT",
+                "ATT",
+                "GTT",
+                "CTC",
+                "CAC",
+                "CGC"
+              ],
+              "aa": "LIALCR",
+              "masses": [
+                57,
+                57,
+                15,
+                57,
+                47,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "IPRTTT",
+              "masses": [
+                57,
+                41,
+                100,
+                45,
+                45,
+                45
+              ]
+            }
+          ],
+          "total": 333
+        },
+        {
+          "index": 91745,
+          "code": "NNSSLLLLCC**HH*WSSSSGGGGKKFFRRRRIIIMPPPPYYEELLRRAAAAVVVVDDQQTTTT",
+          "groups": [
+            {
+              "codons": [
+                "CCT",
+                "CCA",
+                "CCG",
+                "TGG",
+                "CGG",
+                "AGG"
+              ],
+              "aa": "GGGWRR",
+              "masses": [
+                1,
+                1,
+                1,
+                130,
+                100,
+                100
+              ]
+            },
+            {
+              "codons": [
+                "CTC",
+                "CAC",
+                "CGC",
+                "GTG",
+                "GCG",
+                "GAG"
+              ],
+              "aa": "SKRAVQ",
+              "masses": [
+                31,
+                72,
+                100,
+                15,
+                43,
+                72
+              ]
+            },
+            {
+              "codons": [
+                "ATA",
+                "ACA",
+                "AGA",
+                "GGT",
+                "GGC",
+                "GGA"
+              ],
+              "aa": "IPRTTT",
+              "masses": [
+                57,
+                41,
+                100,
+                45,
+                45,
+                45
+              ]
+            }
+          ],
+          "total": 333
+        }
+      ]
+    }
+  }
+}

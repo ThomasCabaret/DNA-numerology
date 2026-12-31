@@ -1,0 +1,571 @@
+{
+  "conventions": {
+    "natural": {
+      "differences": [
+        -1,
+        3,
+        23,
+        0,
+        2,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "-G": {
+      "differences": [
+        0,
+        6,
+        0,
+        0,
+        2,
+        -2,
+        0
+      ],
+      "score": 4
+    },
+    "-A": {
+      "differences": [
+        -3,
+        3,
+        0,
+        0,
+        2,
+        -1,
+        0
+      ],
+      "score": 3
+    },
+    "-S": {
+      "differences": [
+        -1,
+        1,
+        -7,
+        -2,
+        0,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "-P": {
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "score": 7
+    },
+    "-V": {
+      "differences": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "-T": {
+      "differences": [
+        1,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "score": 4
+    },
+    "-C": {
+      "differences": [
+        -2,
+        2,
+        14,
+        -2,
+        0,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "-I": {
+      "differences": [
+        -2,
+        3,
+        9,
+        -2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "-L": {
+      "differences": [
+        -1,
+        -1,
+        -4,
+        -2,
+        -2,
+        -2,
+        0
+      ],
+      "score": 1
+    },
+    "-N": {
+      "differences": [
+        -1,
+        5,
+        12,
+        -2,
+        2,
+        0,
+        0
+      ],
+      "score": 2
+    },
+    "-D": {
+      "differences": [
+        -1,
+        3,
+        12,
+        -2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "-Q": {
+      "differences": [
+        -2,
+        4,
+        11,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "score": 3
+    },
+    "-K": {
+      "differences": [
+        -2,
+        4,
+        11,
+        -2,
+        2,
+        0,
+        0
+      ],
+      "score": 2
+    },
+    "-E": {
+      "differences": [
+        -1,
+        5,
+        11,
+        -2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "-M": {
+      "differences": [
+        -2,
+        3,
+        18,
+        -2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "-H": {
+      "differences": [
+        -2,
+        2,
+        12,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "score": 3
+    },
+    "-F": {
+      "differences": [
+        -2,
+        2,
+        16,
+        -2,
+        0,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "-R": {
+      "differences": [
+        1,
+        5,
+        -12,
+        -2,
+        0,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "-Y": {
+      "differences": [
+        0,
+        2,
+        14,
+        -2,
+        0,
+        -1,
+        0
+      ],
+      "score": 3
+    },
+    "-W": {
+      "differences": [
+        -1,
+        4,
+        18,
+        -2,
+        0,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+G": {
+      "differences": [
+        -2,
+        0,
+        46,
+        0,
+        2,
+        0,
+        0
+      ],
+      "score": 4
+    },
+    "+A": {
+      "differences": [
+        1,
+        3,
+        46,
+        0,
+        2,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "+S": {
+      "differences": [
+        -1,
+        5,
+        53,
+        2,
+        4,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "+P": {
+      "differences": [
+        -2,
+        6,
+        46,
+        0,
+        4,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+V": {
+      "differences": [
+        -3,
+        3,
+        42,
+        0,
+        2,
+        0,
+        0
+      ],
+      "score": 3
+    },
+    "+T": {
+      "differences": [
+        -3,
+        3,
+        46,
+        0,
+        2,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+C": {
+      "differences": [
+        0,
+        4,
+        32,
+        2,
+        4,
+        0,
+        0
+      ],
+      "score": 3
+    },
+    "+I": {
+      "differences": [
+        0,
+        3,
+        37,
+        2,
+        2,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "+L": {
+      "differences": [
+        -1,
+        7,
+        50,
+        2,
+        6,
+        0,
+        0
+      ],
+      "score": 2
+    },
+    "+N": {
+      "differences": [
+        -1,
+        1,
+        34,
+        2,
+        2,
+        -2,
+        0
+      ],
+      "score": 1
+    },
+    "+D": {
+      "differences": [
+        -1,
+        3,
+        34,
+        2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "+Q": {
+      "differences": [
+        0,
+        2,
+        35,
+        2,
+        4,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+K": {
+      "differences": [
+        0,
+        2,
+        35,
+        2,
+        2,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+E": {
+      "differences": [
+        -1,
+        1,
+        35,
+        2,
+        2,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "+M": {
+      "differences": [
+        0,
+        3,
+        28,
+        2,
+        2,
+        -1,
+        0
+      ],
+      "score": 2
+    },
+    "+H": {
+      "differences": [
+        0,
+        4,
+        34,
+        2,
+        4,
+        -2,
+        0
+      ],
+      "score": 2
+    },
+    "+F": {
+      "differences": [
+        0,
+        4,
+        30,
+        2,
+        4,
+        0,
+        0
+      ],
+      "score": 3
+    },
+    "+R": {
+      "differences": [
+        -3,
+        1,
+        58,
+        2,
+        4,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "+Y": {
+      "differences": [
+        -2,
+        4,
+        32,
+        2,
+        4,
+        -1,
+        0
+      ],
+      "score": 1
+    },
+    "+W": {
+      "differences": [
+        -1,
+        2,
+        28,
+        2,
+        4,
+        0,
+        0
+      ],
+      "score": 2
+    }
+  },
+  "intersection": {
+    "n": 891584,
+    "nucleons": 42,
+    "any_unit": 2973,
+    "plus_sym": 2,
+    "strict_tie": 2342,
+    "denom": 522547200,
+    "fixed": 2,
+    "tMS_strict": {
+      "n": 19,
+      "nucleons": 1,
+      "any_unit": 1,
+      "plus_sym": 1,
+      "strict_tie": 1,
+      "denom": 1402
+    },
+    "tMS_wide": {
+      "n": 10691,
+      "nucleons": 2,
+      "any_unit": 16,
+      "plus_sym": 2,
+      "strict_tie": 15,
+      "denom": 2850168
+    },
+    "MS_strict": {
+      "n": 255,
+      "nucleons": 1,
+      "any_unit": 1,
+      "plus_sym": 1,
+      "strict_tie": 1,
+      "denom": 155786
+    },
+    "MS_wide": {
+      "n": 25328,
+      "nucleons": 2,
+      "any_unit": 53,
+      "plus_sym": 2,
+      "strict_tie": 48,
+      "denom": 10040514
+    }
+  },
+  "mass": {
+    "tMS": {
+      "wide": {
+        "n": 1030165,
+        "rank": 1281,
+        "ideo": 1344,
+        "both": 4,
+        "all_three": 2
+      },
+      "strict": {
+        "n": 592,
+        "rank": 2,
+        "ideo": 8,
+        "both": 1,
+        "all_three": 1
+      }
+    },
+    "MS": {
+      "wide": {
+        "n": 2285903,
+        "rank": 4998,
+        "ideo": 1514,
+        "both": 4,
+        "all_three": 2
+      },
+      "strict": {
+        "n": 45949,
+        "rank": 130,
+        "ideo": 56,
+        "both": 1,
+        "all_three": 1
+      }
+    }
+  }
+}

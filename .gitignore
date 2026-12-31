@@ -1,0 +1,39 @@
+# Local tools and Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Only compact results, standalone readers and the paper are published.
+/output/*
+!/output/*.json
+!/output/essais2017.txt
+!/output/explorateur.html
+!/output/symetries.html
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/genetic-code-audit.pdf
+
+# Keep downloaded papers local. The public-domain C++ source is redistributable.
+/references/*.pdf
+/tmp/
+*.aux
+*.out
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.bbl
+*.blg
+/paper/*.pdf

@@ -1,0 +1,247 @@
+{
+  "cubes": 216,
+  "profiles": 115,
+  "quadruples": 419441,
+  "distinct": 134473,
+  "example": [
+    {
+      "bases": [
+        "TG",
+        "TG",
+        "TG"
+      ],
+      "codons": [
+        "TTT",
+        "TTG",
+        "TGT",
+        "TGG",
+        "GTT",
+        "GTG",
+        "GGT",
+        "GGG"
+      ],
+      "acids": "FLCWVVGG",
+      "values": [
+        49,
+        33,
+        25,
+        69,
+        25,
+        25,
+        1,
+        1
+      ]
+    },
+    {
+      "bases": [
+        "TG",
+        "AC",
+        "TC"
+      ],
+      "codons": [
+        "TCT",
+        "TCC",
+        "TAT",
+        "TAC",
+        "GCT",
+        "GCC",
+        "GAT",
+        "GAC"
+      ],
+      "acids": "SSYYAADD",
+      "values": [
+        17,
+        17,
+        57,
+        57,
+        9,
+        9,
+        31,
+        31
+      ]
+    },
+    {
+      "bases": [
+        "AG",
+        "AC",
+        "AG"
+      ],
+      "codons": [
+        "ACA",
+        "ACG",
+        "AAA",
+        "AAG",
+        "GCA",
+        "GCG",
+        "GAA",
+        "GAG"
+      ],
+      "acids": "TTKKAAEE",
+      "values": [
+        25,
+        25,
+        41,
+        41,
+        9,
+        9,
+        39,
+        39
+      ]
+    },
+    {
+      "bases": [
+        "CG",
+        "TG",
+        "AC"
+      ],
+      "codons": [
+        "CTC",
+        "CTA",
+        "CGC",
+        "CGA",
+        "GTC",
+        "GTA",
+        "GGC",
+        "GGA"
+      ],
+      "acids": "LLRRVVGG",
+      "values": [
+        33,
+        33,
+        55,
+        55,
+        25,
+        25,
+        1,
+        1
+      ]
+    }
+  ],
+  "tMS": {
+    "strict": {
+      "n": 1402,
+      "fixed_228": 6,
+      "fixed_any": 6,
+      "any_boxes_228": 91,
+      "any_boxes_any_value": 204,
+      "any_boxes_per_unit": [
+        6,
+        204,
+        21
+      ],
+      "any_boxes_any_unit": 225,
+      "most_equal_hist": [
+        0,
+        0,
+        0,
+        9,
+        488,
+        684,
+        185,
+        27,
+        6,
+        2,
+        1
+      ],
+      "at_least_7": 36,
+      "both": 26
+    },
+    "wide": {
+      "n": 2850168,
+      "fixed_228": 609,
+      "fixed_any": 888,
+      "any_boxes_228": 54574,
+      "any_boxes_any_value": 245349,
+      "any_boxes_per_unit": [
+        12745,
+        245349,
+        115327
+      ],
+      "any_boxes_any_unit": 355979,
+      "most_equal_hist": [
+        0,
+        0,
+        0,
+        18458,
+        774556,
+        1268617,
+        570346,
+        165205,
+        41765,
+        9160,
+        1623,
+        343,
+        69,
+        18,
+        6,
+        2
+      ],
+      "at_least_7": 218191,
+      "both": 62761
+    }
+  },
+  "MS": {
+    "strict": {
+      "n": 155786,
+      "fixed_228": 44,
+      "fixed_any": 44,
+      "any_boxes_228": 2023,
+      "any_boxes_any_value": 8737,
+      "any_boxes_per_unit": [
+        924,
+        8737,
+        6098
+      ],
+      "any_boxes_any_unit": 15246,
+      "most_equal_hist": [
+        0,
+        0,
+        0,
+        1145,
+        47640,
+        70887,
+        27943,
+        6870,
+        1100,
+        168,
+        29,
+        4
+      ],
+      "at_least_7": 8171,
+      "both": 1967
+    },
+    "wide": {
+      "n": 10040514,
+      "fixed_228": 672,
+      "fixed_any": 1162,
+      "any_boxes_228": 153330,
+      "any_boxes_any_value": 736730,
+      "any_boxes_per_unit": [
+        52495,
+        736730,
+        413314
+      ],
+      "any_boxes_any_unit": 1154161,
+      "most_equal_hist": [
+        0,
+        0,
+        0,
+        62401,
+        2709639,
+        4463694,
+        2025249,
+        589958,
+        147961,
+        33329,
+        6565,
+        1385,
+        268,
+        53,
+        10,
+        2
+      ],
+      "at_least_7": 779531,
+      "both": 195295
+    }
+  }
+}

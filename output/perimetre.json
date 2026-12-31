@@ -1,0 +1,101 @@
+{
+  "contrasts": 33,
+  "global_layouts": 24,
+  "basic_per_family": [
+    12,
+    3,
+    6,
+    3
+  ],
+  "wide_per_family": [
+    12,
+    6,
+    12,
+    3
+  ],
+  "tMS": {
+    "standard_max": {
+      "n": 1402,
+      "hits": {
+        "original": 2,
+        "unit": 2,
+        "common_letters": 2,
+        "independent_letters": 2,
+        "independent_units": 2,
+        "positions": 2
+      },
+      "by_unit": {
+        "nucleons": 2,
+        "protons": 0,
+        "neutrons": 0
+      },
+      "examples": {
+        "original": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG"
+      }
+    },
+    "plus_sd": {
+      "n": 2850168,
+      "hits": {
+        "original": 4,
+        "unit": 4,
+        "common_letters": 4,
+        "independent_letters": 4,
+        "independent_units": 20,
+        "positions": 73
+      },
+      "by_unit": {
+        "nucleons": 4,
+        "protons": 0,
+        "neutrons": 0
+      },
+      "examples": {
+        "original": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+        "independent_units": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMVVVVNNKKSSRRTTTTAAAADDEEGGGG",
+        "positions": "FFLLRRRRYY**CC*MLLLLVVVVHHEESSSSIIIWGGGGNNKKRRSSPPPPTTTTQQDDAAAA"
+      }
+    }
+  },
+  "MS": {
+    "standard_max": {
+      "n": 155786,
+      "hits": {
+        "original": 2,
+        "unit": 2,
+        "common_letters": 2,
+        "independent_letters": 2,
+        "independent_units": 2,
+        "positions": 3
+      },
+      "by_unit": {
+        "nucleons": 2,
+        "protons": 0,
+        "neutrons": 0
+      },
+      "examples": {
+        "original": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+        "positions": "YYRRLLLLFF**CC*WRRRRAAAAKKDDSSSSIIIMVVVVQQNNLLSSPPPPTTTTHHEEGGGG"
+      }
+    },
+    "plus_sd": {
+      "n": 10040514,
+      "hits": {
+        "original": 4,
+        "unit": 4,
+        "common_letters": 4,
+        "independent_letters": 4,
+        "independent_units": 56,
+        "positions": 308
+      },
+      "by_unit": {
+        "nucleons": 4,
+        "protons": 0,
+        "neutrons": 0
+      },
+      "examples": {
+        "original": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+        "independent_units": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMVVVVNNKKSSRRTTTTAAAADDEEGGGG",
+        "positions": "YYSSLLLLFF**CC*WSSSSVVVVHHQQRRRRIIIMTTTTNNKKLLRRAAAAGGGGDDEEPPPP"
+      }
+    }
+  }
+}

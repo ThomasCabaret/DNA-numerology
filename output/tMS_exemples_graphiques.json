@@ -1,0 +1,1321 @@
+{
+  "joint": [
+    {
+      "index": 0,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+      "strict": true,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 8
+    },
+    {
+      "index": 3688,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        72,
+        224
+      ],
+      "sym": 8
+    },
+    {
+      "index": 226740,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        3
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        136,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 241406,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        3
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        136,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 248878,
+      "code": "FFLLRRRRYY**CC*MLLLLGGGGHHNNSSSSIIIWTTTTQQKKRRSSAAAAPPPPDDEEVVVV",
+      "strict": false,
+      "ranks": [
+        0,
+        5,
+        0
+      ],
+      "graphic": [
+        44,
+        44,
+        228,
+        228,
+        90,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 272726,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        3
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        136,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 280366,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        3
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        136,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 370782,
+      "code": "FFLLRRRRYY**CC*MLLLLGGGGHHNNSSSSIIIWTTTTKKQQRRSSAAAAVVVVDDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        1
+      ],
+      "graphic": [
+        44,
+        44,
+        96,
+        96,
+        83,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 370790,
+      "code": "FFLLRRRRYY**CC*MLLLLTTTTHHNNSSSSIIIWGGGGKKQQRRSSAAAAVVVVDDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        112,
+        112,
+        228,
+        228,
+        78,
+        252
+      ],
+      "sym": 0
+    },
+    {
+      "index": 370801,
+      "code": "FFLLRRRRYY**CC*MLLLLVVVVHHNNSSSSIIIWGGGGKKQQRRSSAAAATTTTDDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        160,
+        160,
+        192,
+        192,
+        78,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 379243,
+      "code": "FFLLRRRRYY**CC*MLLLLGGGGNNHHSSSSIIIWTTTTKKQQRRSSAAAAVVVVDDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        44,
+        44,
+        96,
+        96,
+        83,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 519864,
+      "code": "FFLLRRRRYY**CC*MLLLLVVVVKKHHSSSSIIIWGGGGEEDDRRSSAAAAPPPPQQNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        90,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 605764,
+      "code": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        62,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 675552,
+      "code": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        62,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 801917,
+      "code": "CCLLRRRRKK**NN*MLLLLAAAADDEESSSSIIIWTTTTHHFFRRSSVVVVGGGGQQYYPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        32,
+        32,
+        79,
+        79,
+        264,
+        93
+      ],
+      "sym": 0
+    },
+    {
+      "index": 867253,
+      "code": "YYLLRRRRHH**QQ*WLLLLVVVVFFCCSSSSIIIMAAAANNKKRRSSTTTTPPPPEEDDGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        0,
+        0
+      ],
+      "graphic": [
+        24,
+        24,
+        216,
+        216,
+        264,
+        192
+      ],
+      "sym": 0
+    },
+    {
+      "index": 904342,
+      "code": "CCLLRRRRHH**QQ*WLLLLPPPPYYFFSSSSIIIMGGGGDDEERRSSTTTTVVVVKKNNAAAA",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        0
+      ],
+      "graphic": [
+        60,
+        60,
+        72,
+        180,
+        78,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 927263,
+      "code": "YYLLRRRRHH**QQ*WLLLLVVVVFFCCSSSSIIIMAAAAKKNNRRSSTTTTPPPPDDEEGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        0,
+        0
+      ],
+      "graphic": [
+        24,
+        24,
+        216,
+        216,
+        264,
+        192
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1063218,
+      "code": "FFLLSSSSYY**KK*MLLLLVVVVCCHHRRRRIIIWTTTTNNEESSRRAAAAPPPPQQDDGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        192,
+        192,
+        192,
+        252,
+        108,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1616020,
+      "code": "YYLLSSSSNN**FF*MLLLLPPPPEEQQRRRRIIIWTTTTDDKKSSRRVVVVAAAAHHCCGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1801054,
+      "code": "YYLLSSSSNN**FF*MLLLLPPPPHHCCRRRRIIIWTTTTKKDDSSRRVVVVAAAAQQEEGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1824326,
+      "code": "YYLLSSSSNN**FF*MLLLLPPPPCCHHRRRRIIIWTTTTKKDDSSRRVVVVAAAAQQEEGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1828792,
+      "code": "YYLLSSSSNN**FF*MLLLLPPPPHHCCRRRRIIIWTTTTKKDDSSRRVVVVAAAAEEQQGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1861944,
+      "code": "YYLLSSSSEE**FF*MLLLLAAAANNQQRRRRIIIWTTTTKKDDSSRRVVVVPPPPHHCCGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        4,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        144,
+        224
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2168489,
+      "code": "CCLLRRRRFF**YY*WLLLLGGGGQQKKSSSSIIIMTTTTNNHHRRSSVVVVAAAADDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        228,
+        228,
+        168,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2168531,
+      "code": "CCLLRRRRFF**YY*WLLLLGGGGQQKKSSSSIIIMTTTTNNHHRRSSPPPPAAAADDEEVVVV",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        228,
+        228,
+        168,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2244605,
+      "code": "CCLLRRRRDD**YY*WLLLLTTTTKKFFSSSSIIIMVVVVNNQQRRSSPPPPAAAAEEHHGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        96,
+        228,
+        60,
+        252
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2244607,
+      "code": "CCLLRRRRDD**YY*WLLLLTTTTKKFFSSSSIIIMPPPPNNQQRRSSVVVVAAAAEEHHGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        96,
+        228,
+        72,
+        252
+      ],
+      "sym": 0
+    }
+  ],
+  "both": [
+    {
+      "index": 248878,
+      "code": "FFLLRRRRYY**CC*MLLLLGGGGHHNNSSSSIIIWTTTTQQKKRRSSAAAAPPPPDDEEVVVV",
+      "strict": false,
+      "ranks": [
+        0,
+        5,
+        0
+      ],
+      "graphic": [
+        44,
+        44,
+        228,
+        228,
+        90,
+        228
+      ],
+      "sym": 0
+    }
+  ],
+  "same": [
+    {
+      "index": 0,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+      "strict": true,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 8
+    },
+    {
+      "index": 3688,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        72,
+        224
+      ],
+      "sym": 8
+    },
+    {
+      "index": 74297,
+      "code": "YYLLRRRRFF**CC*WLLLLGGGGKKQQSSSSIIIMVVVVNNHHRRSSAAAATTTTEEDDPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        160,
+        160,
+        192,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 117400,
+      "code": "YYLLRRRRHH**CC*MLLLLAAAAKKEESSSSIIIWPPPPNNDDRRSSVVVVTTTTFFQQGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        78,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 605764,
+      "code": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        62,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 675552,
+      "code": "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        232,
+        232,
+        232,
+        232,
+        62,
+        248
+      ],
+      "sym": 0
+    },
+    {
+      "index": 692311,
+      "code": "FFLLRRRRQQ**CC*MLLLLGGGGKKDDSSSSIIIWPPPPHHEERRSSVVVVAAAAYYNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        1,
+        4
+      ],
+      "graphic": [
+        32,
+        32,
+        192,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 801917,
+      "code": "CCLLRRRRKK**NN*MLLLLAAAADDEESSSSIIIWTTTTHHFFRRSSVVVVGGGGQQYYPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        32,
+        32,
+        79,
+        79,
+        264,
+        93
+      ],
+      "sym": 0
+    },
+    {
+      "index": 867253,
+      "code": "YYLLRRRRHH**QQ*WLLLLVVVVFFCCSSSSIIIMAAAANNKKRRSSTTTTPPPPEEDDGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        0,
+        0
+      ],
+      "graphic": [
+        24,
+        24,
+        216,
+        216,
+        264,
+        192
+      ],
+      "sym": 0
+    },
+    {
+      "index": 927263,
+      "code": "YYLLRRRRHH**QQ*WLLLLVVVVFFCCSSSSIIIMAAAAKKNNRRSSTTTTPPPPDDEEGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        0,
+        0
+      ],
+      "graphic": [
+        24,
+        24,
+        216,
+        216,
+        264,
+        192
+      ],
+      "sym": 0
+    },
+    {
+      "index": 960363,
+      "code": "FFLLRRRRHH**QQ*WLLLLPPPPYYCCSSSSIIIMVVVVEEKKRRSSTTTTAAAANNDDGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        0,
+        0
+      ],
+      "graphic": [
+        12,
+        12,
+        90,
+        216,
+        192,
+        192
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1172130,
+      "code": "FFLLRRRRKK**HH*MLLLLAAAADDEESSSSIIIWGGGGNNQQRRSSVVVVPPPPCCYYTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        1,
+        4
+      ],
+      "graphic": [
+        32,
+        32,
+        78,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1287754,
+      "code": "FFLLRRRRQQ**HH*MLLLLAAAADDEESSSSIIIWPPPPKKNNRRSSVVVVGGGGCCYYTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        1,
+        4
+      ],
+      "graphic": [
+        32,
+        32,
+        78,
+        192,
+        65,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1465279,
+      "code": "CCLLRRRRHH**FF*WLLLLPPPPYYQQSSSSIIIMTTTTNNEERRSSVVVVGGGGKKDDAAAA",
+      "strict": false,
+      "ranks": [
+        2,
+        0,
+        4
+      ],
+      "graphic": [
+        -4,
+        -4,
+        72,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1465283,
+      "code": "CCLLRRRRHH**FF*WLLLLVVVVYYQQSSSSIIIMTTTTNNEERRSSPPPPGGGGKKDDAAAA",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        72,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1510523,
+      "code": "CCLLRRRRYY**FF*WLLLLGGGGKKQQSSSSIIIMVVVVNNEERRSSPPPPTTTTHHDDAAAA",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        -4,
+        -4,
+        96,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1510525,
+      "code": "CCLLRRRRYY**FF*WLLLLGGGGKKQQSSSSIIIMPPPPNNEERRSSVVVVTTTTHHDDAAAA",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        -4,
+        -4,
+        96,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1558907,
+      "code": "CCLLRRRRYY**FF*MLLLLAAAAHHNNSSSSIIIWVVVVDDEERRSSPPPPGGGGQQKKTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        20,
+        20,
+        78,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1558909,
+      "code": "CCLLRRRRYY**FF*MLLLLAAAAHHNNSSSSIIIWPPPPDDEERRSSVVVVGGGGQQKKTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        32,
+        32,
+        78,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 1881773,
+      "code": "CCLLRRRRQQ**FF*WLLLLGGGGDDEESSSSIIIMPPPPKKHHRRSSVVVVAAAAYYNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        4,
+        0
+      ],
+      "graphic": [
+        8,
+        8,
+        78,
+        78,
+        216,
+        90
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2001883,
+      "code": "CCLLRRRRKK**FF*WLLLLAAAAYYQQSSSSIIIMTTTTHHDDRRSSVVVVPPPPNNEEGGGG",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        20,
+        20,
+        78,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2075535,
+      "code": "CCLLRRRRNN**FF*WLLLLGGGGYYQQSSSSIIIMPPPPHHEERRSSVVVVAAAAKKDDTTTT",
+      "strict": false,
+      "ranks": [
+        1,
+        1,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        78,
+        192,
+        62,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2105270,
+      "code": "CCLLRRRRQQ**FF*MLLLLGGGGKKDDSSSSIIIWAAAAHHEERRSSVVVVPPPPYYNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        2,
+        4
+      ],
+      "graphic": [
+        20,
+        20,
+        78,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2168489,
+      "code": "CCLLRRRRFF**YY*WLLLLGGGGQQKKSSSSIIIMTTTTNNHHRRSSVVVVAAAADDEEPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        228,
+        228,
+        168,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2168531,
+      "code": "CCLLRRRRFF**YY*WLLLLGGGGQQKKSSSSIIIMTTTTNNHHRRSSPPPPAAAADDEEVVVV",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        228,
+        228,
+        168,
+        228
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2244605,
+      "code": "CCLLRRRRDD**YY*WLLLLTTTTKKFFSSSSIIIMVVVVNNQQRRSSPPPPAAAAEEHHGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        96,
+        228,
+        60,
+        252
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2244607,
+      "code": "CCLLRRRRDD**YY*WLLLLTTTTKKFFSSSSIIIMPPPPNNQQRRSSVVVVAAAAEEHHGGGG",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        96,
+        228,
+        72,
+        252
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2302433,
+      "code": "CCLLRRRRFF**YY*MLLLLAAAAHHNNSSSSIIIWVVVVDDEERRSSPPPPGGGGQQKKTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -4,
+        -4,
+        78,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2302435,
+      "code": "CCLLRRRRFF**YY*MLLLLAAAAHHNNSSSSIIIWPPPPDDEERRSSVVVVGGGGQQKKTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        78,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2414915,
+      "code": "CCLLRRRREE**YY*MLLLLAAAAKKFFSSSSIIIWPPPPQQHHRRSSVVVVGGGGDDNNTTTT",
+      "strict": false,
+      "ranks": [
+        1,
+        0,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        78,
+        192,
+        54,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2460891,
+      "code": "FFLLRRRRKK**YY*MLLLLGGGGEEDDSSSSIIIWVVVVQQCCRRSSPPPPAAAAHHNNTTTT",
+      "strict": false,
+      "ranks": [
+        2,
+        4,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        72,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2460893,
+      "code": "FFLLRRRRKK**YY*MLLLLGGGGEEDDSSSSIIIWPPPPQQCCRRSSVVVVAAAAHHNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        2,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        72,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2474556,
+      "code": "FFLLRRRRKK**YY*MLLLLGGGGDDEESSSSIIIWPPPPQQCCRRSSVVVVAAAAHHNNTTTT",
+      "strict": false,
+      "ranks": [
+        0,
+        1,
+        4
+      ],
+      "graphic": [
+        8,
+        8,
+        72,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2578073,
+      "code": "CCLLRRRRHH**YY*WLLLLTTTTNNFFSSSSIIIMPPPPKKQQRRSSVVVVGGGGEEDDAAAA",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -4,
+        -4,
+        114,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2661587,
+      "code": "CCLLRRRRDD**YY*MLLLLVVVVKKHHSSSSIIIWGGGGEENNRRSSTTTTAAAAQQFFPPPP",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        20,
+        20,
+        72,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2661621,
+      "code": "CCLLRRRRDD**YY*MLLLLPPPPKKHHSSSSIIIWGGGGEENNRRSSTTTTAAAAQQFFVVVV",
+      "strict": false,
+      "ranks": [
+        0,
+        1,
+        4
+      ],
+      "graphic": [
+        20,
+        20,
+        72,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2755059,
+      "code": "CCLLRRRRKK**YY*WLLLLGGGGQQFFSSSSIIIMTTTTHHNNRRSSVVVVPPPPDDEEAAAA",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        78,
+        192,
+        168,
+        216
+      ],
+      "sym": 0
+    },
+    {
+      "index": 2755066,
+      "code": "CCLLRRRRKK**YY*WLLLLGGGGQQFFSSSSIIIMTTTTHHNNRRSSPPPPVVVVDDEEAAAA",
+      "strict": false,
+      "ranks": [
+        0,
+        0,
+        4
+      ],
+      "graphic": [
+        -16,
+        -16,
+        78,
+        192,
+        144,
+        216
+      ],
+      "sym": 0
+    }
+  ],
+  "local": [
+    {
+      "index": 0,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+      "strict": true,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        112,
+        224
+      ],
+      "sym": 8
+    },
+    {
+      "index": 3688,
+      "code": "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+      "strict": false,
+      "ranks": [
+        4,
+        1,
+        1
+      ],
+      "graphic": [
+        208,
+        208,
+        208,
+        208,
+        72,
+        224
+      ],
+      "sym": 8
+    }
+  ]
+}

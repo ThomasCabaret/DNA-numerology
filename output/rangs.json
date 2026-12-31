@@ -1,0 +1,570 @@
+{
+  "tests": [
+    "fig5a-0",
+    "fig5b-1",
+    "fig8a-2",
+    "fig8b-3",
+    "fig5a-4",
+    "fig8b-5",
+    "fig5a-6",
+    "fig5b-7",
+    "fig8a-8",
+    "fig5a-9",
+    "fig8b-10",
+    "fig5a-11",
+    "fig5b-12",
+    "fig8a-13",
+    "fig5a-14",
+    "fig5a-15",
+    "fig5a-16",
+    "fig5a-17",
+    "fig8a-18",
+    "fig5a-19",
+    "fig8a-20",
+    "fig5a-21",
+    "fig5a-22",
+    "fig8a-23",
+    "fig5b-24",
+    "fig8a-25",
+    "fig5b-26",
+    "fig8a-27",
+    "fig5b-28",
+    "fig8a-29",
+    "fig8a-30",
+    "fig8a-31",
+    "fig8a-32",
+    "codons 1TC vs complement",
+    "codons 1TC + vs blocs",
+    "codons 1TC - vs blocs",
+    "codons 1TA vs complement",
+    "codons 1TA + vs blocs",
+    "codons 1TA - vs blocs",
+    "codons 1TG vs complement",
+    "codons 1TG + vs blocs",
+    "codons 1TG - vs blocs",
+    "codons 2TC vs complement",
+    "codons 2TC + vs blocs",
+    "codons 2TC - vs blocs",
+    "codons 2TA vs complement",
+    "codons 2TA + vs blocs",
+    "codons 2TA - vs blocs",
+    "codons 2TG vs complement",
+    "codons 2TG + vs blocs",
+    "codons 2TG - vs blocs",
+    "codons 3TC vs complement",
+    "codons 3TC + vs blocs",
+    "codons 3TC - vs blocs",
+    "codons 1TC 2TC ++ vs --",
+    "codons 1TC 2TC +- vs -+",
+    "codons 1TC 3TC ++ vs --",
+    "codons 1TC 3TC +- vs -+",
+    "codons 1TA 2TA ++ vs --",
+    "codons 1TA 2TA +- vs -+",
+    "codons 1TA 3TA ++ vs --",
+    "codons 1TA 3TA +- vs -+",
+    "codons 1TG 2TG ++ vs --",
+    "codons 1TG 2TG +- vs -+",
+    "codons 1TG 3TG ++ vs --",
+    "codons 1TG 3TG +- vs -+",
+    "codons 2TC 3TC ++ vs --",
+    "codons 2TC 3TC +- vs -+",
+    "codons 2TA 3TA ++ vs --",
+    "codons 2TA 3TA +- vs -+",
+    "codons 2TG 3TG ++ vs --",
+    "codons 2TG 3TG +- vs -+",
+    "series 1TC vs complement",
+    "series 1TA vs complement",
+    "series 1TG vs complement",
+    "series 2TC vs complement",
+    "series 2TA vs complement",
+    "series 2TG vs complement",
+    "series 1TC 2TC +- vs -+",
+    "series 1TA 2TA +- vs -+",
+    "series 1TG 2TG +- vs -+",
+    "codons 1TC 2TC XOR vs complement",
+    "codons 1TC 2TC XOR + vs blocs",
+    "codons 1TC 2TC XOR - vs blocs",
+    "codons 1TC 2TA XOR vs complement",
+    "codons 1TC 2TA XOR + vs blocs",
+    "codons 1TC 2TA XOR - vs blocs",
+    "codons 1TC 2TA ++ vs --",
+    "codons 1TC 2TA +- vs -+",
+    "codons 1TC 2TG XOR vs complement",
+    "codons 1TC 2TG XOR + vs blocs",
+    "codons 1TC 2TG XOR - vs blocs",
+    "codons 1TC 2TG ++ vs --",
+    "codons 1TC 2TG +- vs -+",
+    "codons 1TC 3TC XOR vs complement",
+    "codons 1TC 3TC XOR + vs blocs",
+    "codons 1TC 3TC XOR - vs blocs",
+    "codons 1TC 3TA XOR vs complement",
+    "codons 1TC 3TA XOR + vs blocs",
+    "codons 1TC 3TA XOR - vs blocs",
+    "codons 1TC 3TA ++ vs --",
+    "codons 1TC 3TA +- vs -+",
+    "codons 1TA 2TC XOR vs complement",
+    "codons 1TA 2TC XOR + vs blocs",
+    "codons 1TA 2TC XOR - vs blocs",
+    "codons 1TA 2TC ++ vs --",
+    "codons 1TA 2TC +- vs -+",
+    "codons 1TA 2TA XOR vs complement",
+    "codons 1TA 2TA XOR + vs blocs",
+    "codons 1TA 2TA XOR - vs blocs",
+    "codons 1TA 2TG XOR vs complement",
+    "codons 1TA 2TG XOR + vs blocs",
+    "codons 1TA 2TG XOR - vs blocs",
+    "codons 1TA 2TG ++ vs --",
+    "codons 1TA 2TG +- vs -+",
+    "codons 1TA 3TC XOR vs complement",
+    "codons 1TA 3TC XOR + vs blocs",
+    "codons 1TA 3TC XOR - vs blocs",
+    "codons 1TA 3TC ++ vs --",
+    "codons 1TA 3TC +- vs -+",
+    "codons 1TG 2TC XOR vs complement",
+    "codons 1TG 2TC XOR + vs blocs",
+    "codons 1TG 2TC XOR - vs blocs",
+    "codons 1TG 2TC ++ vs --",
+    "codons 1TG 2TC +- vs -+",
+    "codons 1TG 2TA XOR vs complement",
+    "codons 1TG 2TA XOR + vs blocs",
+    "codons 1TG 2TA XOR - vs blocs",
+    "codons 1TG 2TA ++ vs --",
+    "codons 1TG 2TA +- vs -+",
+    "codons 1TG 2TG XOR vs complement",
+    "codons 1TG 2TG XOR + vs blocs",
+    "codons 1TG 2TG XOR - vs blocs",
+    "codons 1TG 3TC XOR vs complement",
+    "codons 1TG 3TC XOR + vs blocs",
+    "codons 1TG 3TC XOR - vs blocs",
+    "codons 1TG 3TC ++ vs --",
+    "codons 1TG 3TC +- vs -+",
+    "codons 2TC 3TC XOR vs complement",
+    "codons 2TC 3TC XOR + vs blocs",
+    "codons 2TC 3TC XOR - vs blocs",
+    "codons 2TC 3TA ++ vs --",
+    "codons 2TC 3TA +- vs -+",
+    "codons 2TA 3TC XOR vs complement",
+    "codons 2TA 3TC XOR + vs blocs",
+    "codons 2TA 3TC XOR - vs blocs",
+    "codons 2TA 3TC ++ vs --",
+    "codons 2TA 3TC +- vs -+",
+    "codons 2TG 3TC XOR vs complement",
+    "codons 2TG 3TC XOR + vs blocs",
+    "codons 2TG 3TC XOR - vs blocs",
+    "codons 2TG 3TC ++ vs --",
+    "codons 2TG 3TC +- vs -+",
+    "series 1TC 2TC XOR vs complement",
+    "series 1TC 2TC XOR + vs blocs",
+    "series 1TC 2TC XOR - vs blocs",
+    "series 1TC 2TA XOR vs complement",
+    "series 1TC 2TA XOR + vs blocs",
+    "series 1TC 2TA XOR - vs blocs",
+    "series 1TC 2TA ++ vs --",
+    "series 1TC 2TA +- vs -+",
+    "series 1TC 2TG XOR vs complement",
+    "series 1TC 2TG XOR + vs blocs",
+    "series 1TC 2TG XOR - vs blocs",
+    "series 1TC 2TG ++ vs --",
+    "series 1TC 2TG +- vs -+",
+    "series 1TA 2TC XOR vs complement",
+    "series 1TA 2TC XOR + vs blocs",
+    "series 1TA 2TC XOR - vs blocs",
+    "series 1TA 2TC ++ vs --",
+    "series 1TA 2TC +- vs -+",
+    "series 1TA 2TA XOR vs complement",
+    "series 1TA 2TA XOR + vs blocs",
+    "series 1TA 2TA XOR - vs blocs",
+    "series 1TA 2TG XOR vs complement",
+    "series 1TA 2TG XOR + vs blocs",
+    "series 1TA 2TG XOR - vs blocs",
+    "series 1TA 2TG ++ vs --",
+    "series 1TA 2TG +- vs -+",
+    "series 1TG 2TC XOR vs complement",
+    "series 1TG 2TC XOR + vs blocs",
+    "series 1TG 2TC XOR - vs blocs",
+    "series 1TG 2TC ++ vs --",
+    "series 1TG 2TC +- vs -+",
+    "series 1TG 2TA XOR vs complement",
+    "series 1TG 2TA XOR + vs blocs",
+    "series 1TG 2TA XOR - vs blocs",
+    "series 1TG 2TA ++ vs --",
+    "series 1TG 2TA +- vs -+",
+    "series 1TG 2TG XOR vs complement",
+    "series 1TG 2TG XOR + vs blocs",
+    "series 1TG 2TG XOR - vs blocs"
+  ],
+  "limits": [
+    33,
+    81,
+    192
+  ],
+  "standard": [
+    [
+      "fig5a-0",
+      "fig5b-1",
+      "fig8a-2",
+      "fig8b-3"
+    ],
+    [
+      "fig8b-3"
+    ],
+    [
+      "fig8b-3"
+    ]
+  ],
+  "tMS": {
+    "strict": [
+      {
+        "n_tests": 33,
+        "nucleons": {
+          "hist": [
+            1136,
+            246,
+            13,
+            5,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            718,
+            609,
+            64,
+            9,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        }
+      },
+      {
+        "n_tests": 81,
+        "nucleons": {
+          "hist": [
+            1110,
+            263,
+            22,
+            5,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            640,
+            645,
+            106,
+            9,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        }
+      },
+      {
+        "n_tests": 192,
+        "nucleons": {
+          "hist": [
+            1079,
+            286,
+            30,
+            5,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            467,
+            719,
+            197,
+            17,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        }
+      }
+    ],
+    "wide": [
+      {
+        "n_tests": 33,
+        "nucleons": {
+          "hist": [
+            2644276,
+            199415,
+            6345,
+            128,
+            4
+          ],
+          "standard": 4,
+          "at_least": 4,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            1852073,
+            902538,
+            89296,
+            5880,
+            358,
+            23
+          ],
+          "standard": 4,
+          "at_least": 381,
+          "above": 23
+        }
+      },
+      {
+        "n_tests": 81,
+        "nucleons": {
+          "hist": [
+            2547015,
+            287914,
+            14808,
+            422,
+            9
+          ],
+          "standard": 4,
+          "at_least": 9,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            1531582,
+            1157734,
+            149002,
+            11154,
+            666,
+            30
+          ],
+          "standard": 4,
+          "at_least": 696,
+          "above": 30
+        }
+      },
+      {
+        "n_tests": 192,
+        "nucleons": {
+          "hist": [
+            2259985,
+            521392,
+            63757,
+            4779,
+            249,
+            6
+          ],
+          "standard": 4,
+          "at_least": 255,
+          "above": 6
+        },
+        "best_unit": {
+          "hist": [
+            934323,
+            1479237,
+            381105,
+            50631,
+            4602,
+            257,
+            13
+          ],
+          "standard": 4,
+          "at_least": 4872,
+          "above": 270
+        }
+      }
+    ],
+    "max_code": "CCLLRRRRYY**QQ*MLLLLGGGGFFHHSSSSIIIWPPPPNNKKRRSSVVVVAAAAEEDDTTTT",
+    "max_index": 869176
+  },
+  "MS": {
+    "strict": [
+      {
+        "n_tests": 33,
+        "nucleons": {
+          "hist": [
+            148581,
+            7066,
+            130,
+            7,
+            2
+          ],
+          "standard": 4,
+          "at_least": 2,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            102196,
+            48282,
+            4898,
+            385,
+            25
+          ],
+          "standard": 4,
+          "at_least": 25,
+          "above": 0
+        }
+      },
+      {
+        "n_tests": 81,
+        "nucleons": {
+          "hist": [
+            133505,
+            19793,
+            2331,
+            152,
+            5
+          ],
+          "standard": 4,
+          "at_least": 5,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            80270,
+            64419,
+            10194,
+            845,
+            58
+          ],
+          "standard": 4,
+          "at_least": 58,
+          "above": 0
+        }
+      },
+      {
+        "n_tests": 192,
+        "nucleons": {
+          "hist": [
+            118551,
+            31432,
+            5273,
+            520,
+            10
+          ],
+          "standard": 4,
+          "at_least": 10,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            49630,
+            79246,
+            23117,
+            3426,
+            349,
+            18
+          ],
+          "standard": 4,
+          "at_least": 367,
+          "above": 18
+        }
+      }
+    ],
+    "wide": [
+      {
+        "n_tests": 33,
+        "nucleons": {
+          "hist": [
+            9424075,
+            596301,
+            19757,
+            374,
+            7
+          ],
+          "standard": 4,
+          "at_least": 7,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            6595440,
+            3095420,
+            322205,
+            25830,
+            1523,
+            92,
+            4
+          ],
+          "standard": 4,
+          "at_least": 1619,
+          "above": 96
+        }
+      },
+      {
+        "n_tests": 81,
+        "nucleons": {
+          "hist": [
+            8881637,
+            1090086,
+            66134,
+            2599,
+            58
+          ],
+          "standard": 4,
+          "at_least": 58,
+          "above": 0
+        },
+        "best_unit": {
+          "hist": [
+            5241413,
+            4167087,
+            579422,
+            49397,
+            3016,
+            173,
+            6
+          ],
+          "standard": 4,
+          "at_least": 3195,
+          "above": 179
+        }
+      },
+      {
+        "n_tests": 192,
+        "nucleons": {
+          "hist": [
+            7947821,
+            1850180,
+            224359,
+            17278,
+            843,
+            33
+          ],
+          "standard": 4,
+          "at_least": 876,
+          "above": 33
+        },
+        "best_unit": {
+          "hist": [
+            3253949,
+            5191558,
+            1377397,
+            195612,
+            20322,
+            1565,
+            102,
+            8,
+            1
+          ],
+          "standard": 4,
+          "at_least": 21998,
+          "above": 1676
+        }
+      }
+    ],
+    "max_code": "FFSSLLLLQQ**CC*MSSSSAAAAKKHHRRRRIIIWVVVVNNYYLLRRPPPPTTTTEEDDGGGG",
+    "max_index": 219734
+  }
+}

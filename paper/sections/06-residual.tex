@@ -1,0 +1,41 @@
+\heading{05}{RESIDUAL SURPRISE}{What survives the search?}
+\lead{We gave each comparison table the same opportunity to change one codon. How often did a different edit turn a near miss into a match?}
+
+\sub{First, test the drawing alone}
+Use the full score of the observed drawing, \(30.490288\ldots\), as the threshold. In every table the fixed rule assigns TGA the meaning shared by TGT and TGC. This need not be cysteine in a permuted table.
+
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Sample of 100,000 per filter} & \textbf{Fixed rule} & \textbf{Best of 1,240} & \textbf{Gain}\\
+\midrule
+Weighted (tMS) & \nWeightedTarget & \nWeightedSearch & +19\\
+Uniform (MS) & \nUniformTarget & \nUniformSearch & +4\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+These are samples without replacement. We also counted the fixed rule exactly. It succeeds in \nDrawFixed{} of \nUniverse{} tables before the polarity filter and \nDrawFiltered{} of \nWeightedTotal{} after weighting and filtering. The drawing becomes \fact{Sea}{7.9 times as frequent}. This association alone cannot identify its evolutionary cause.
+
+\sub{Then require arithmetic as well}
+We score the unedited table on 192 candidate contrasts. A pass requires four linearly independent equalities in a single count type. This new search can use any four qualifying contrasts. P0--P5 required a representative of each specified family. The drawing still uses nucleons after the edit.
+
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+\textbf{Filter} & \textbf{All tables} & \textbf{Arithmetic} & \textbf{Both, fixed} & \textbf{Both, best edit}\\
+\midrule
+Weighted & \nWeightedTotal & \nWeightedArith & \nWeightedBoth & \nWeightedBoth\\
+Uniform & \nUniformTotal & \nUniformArith & \nUniformBoth & \nUniformBoth\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+These counts are exhaustive. The nine weighted successes yield four distinct prefix arrangements after grouping ties. One alternative achieves 36.98 points and four equalities in neutrons. Both lower strings are perfect palindromes.
+\begin{center}
+\begin{tabular}{@{}l@{\hspace{15mm}}l@{}}
+\tagline{OBSERVED \enspace / \enspace 30.49} & \tagline{TABLE 605764 \enspace / \enspace 36.98}\\
+\tn{TATATAG\textcolor{Rust}{ACGC}TATAT} & \tn{TATATAG\textcolor{Sea}{CCGA}TATAT}\\
+\tn{GTAGTAAAAAATGATG} & \tn{GTAGTAAAAAATGATG}
+\end{tabular}
+\end{center}
+\smallprint{Figure 4. Read each line in both directions. The alternative table has two exact lower palindromes. Scores include the upper lines as well. The example was chosen after ranking the alternatives.}
+\panel{Plum}{The strongest remaining restriction}{Require nucleons for both scores. Only two tables pass in either population, including the observed one. The other exchanges glutamine and lysine, which have the same side-chain count. It gives the same drawing.}

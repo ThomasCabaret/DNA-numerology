@@ -1,0 +1,238 @@
+{
+  "tMS0": {
+    "code": "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+    "unit": 2,
+    "layout": 0,
+    "best": [
+      224,
+      [
+        {
+          "strings": [
+            "GGTCGACC",
+            "GCCCTCTG"
+          ],
+          "points": [
+            12,
+            4
+          ],
+          "ties": 1
+        },
+        {
+          "strings": [
+            "TATATAGACGCTATAT",
+            "GTAGTAAAAAATGATG"
+          ],
+          "points": [
+            8,
+            16
+          ],
+          "ties": 0
+        }
+      ]
+    ],
+    "old": [
+      208,
+      [
+        {
+          "strings": [
+            "GGTCGACC",
+            "GCCCTCTG"
+          ],
+          "points": [
+            12,
+            4
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "TATATAGCAGCTATAT",
+            "GTAGTAAAAAATGATG"
+          ],
+          "points": [
+            8,
+            16
+          ],
+          "ties": 1
+        }
+      ]
+    ]
+  },
+  "tMS248878": {
+    "code": "FFLLRRRRYY**CC*MLLLLGGGGHHNNSSSSIIIWTTTTQQKKRRSSAAAAPPPPDDEEVVVV",
+    "unit": 0,
+    "layout": 2,
+    "best": [
+      228,
+      [
+        {
+          "strings": [
+            "TATCGAAGCTAT",
+            "AGTAAAAAATGA"
+          ],
+          "points": [
+            12,
+            12
+          ],
+          "ties": 1
+        },
+        {
+          "strings": [
+            "CGCGGACTTATA",
+            "CTGCGCTCGTGT"
+          ],
+          "points": [
+            12,
+            6
+          ],
+          "ties": 0
+        }
+      ]
+    ],
+    "old": [
+      44,
+      [
+        {
+          "strings": [
+            "CGCGGACT",
+            "CTGCGCTC"
+          ],
+          "points": [
+            0,
+            4
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "TATATCGAAGCTATTA",
+            "GTAGTAAAAAATGAGT"
+          ],
+          "points": [
+            8,
+            8
+          ],
+          "ties": 1
+        }
+      ]
+    ]
+  },
+  "tMS801917": {
+    "code": "CCLLRRRRKK**NN*MLLLLAAAADDEESSSSIIIWTTTTHHFFRRSSVVVVGGGGQQYYPPPP",
+    "unit": 1,
+    "layout": 8,
+    "best": [
+      264,
+      [
+        {
+          "strings": [
+            "CGGCTAATTATA",
+            "GGTTGTGTTGGT"
+          ],
+          "points": [
+            6,
+            12
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "GCATTCCGTAAG",
+            "CCCCAAAAAAAA"
+          ],
+          "points": [
+            18,
+            12
+          ],
+          "ties": 1
+        }
+      ]
+    ],
+    "old": [
+      32,
+      [
+        {
+          "strings": [
+            "GCCGGACT",
+            "CCGGTCTC"
+          ],
+          "points": [
+            8,
+            0
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "ATTATTCGTCAAAGTA",
+            "TGAGTTAAAAAAGAGT"
+          ],
+          "points": [
+            0,
+            8
+          ],
+          "ties": 1
+        }
+      ]
+    ]
+  },
+  "MS1603616": {
+    "code": "YYSSLLLLFF**CC*MSSSSAAAAEEDDRRRRIIIWVVVVHHNNLLRRPPPPGGGGQQKKTTTT",
+    "unit": 2,
+    "layout": 8,
+    "best": [
+      252,
+      [
+        {
+          "strings": [
+            "CGGCTATAATTA",
+            "TTGGGTTGGTGT"
+          ],
+          "points": [
+            6,
+            12
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "GCATTACGGCAT",
+            "CCCCAAAAAAAA"
+          ],
+          "points": [
+            12,
+            12
+          ],
+          "ties": 0
+        }
+      ]
+    ],
+    "old": [
+      8,
+      [
+        {
+          "strings": [
+            "GCCGAGTC",
+            "CCTTCGCG"
+          ],
+          "points": [
+            0,
+            0
+          ],
+          "ties": 0
+        },
+        {
+          "strings": [
+            "TATTAACGGCATATTA",
+            "GTATGAAAAAAAGTGT"
+          ],
+          "points": [
+            8,
+            0
+          ],
+          "ties": 1
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Tested with CPython 3.12. Playwright is optional for the browser check.
+numpy==2.0.2
+numba==0.60.0
+scipy==1.17.1

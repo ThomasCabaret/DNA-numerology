@@ -1,0 +1,43 @@
+\heading{03}{RESEARCHER CHOICES}{How wide was the search?}
+\lead{We vary one kind of freedom at a time. Every comparison table gets the same opportunities, and a table that succeeds in multiple ways counts once.}
+
+\sub{Keep four targets and widen the rules}
+We retain the four variable balances on the previous page. Each row below includes the preceding choices. Both columns use a filter for changes in amino acid polarity between nearby codons. The weighted filter (tMS) distinguishes positions and types of substitution. The uniform filter (MS) treats them equally.\src{5}
+
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & \textbf{Allowed choices} & \textbf{tMS} & \textbf{MS}\\
+ & Tables in the comparison & \nWeightedTotal & \nUniformTotal\\
+\midrule
+\fact{Rust}{P0} & Original groups and nucleon counts & \nWeightedA & \nUniformA\\
+\fact{Rust}{P1} & One common count, including protons or neutrons & \nWeightedB & \nUniformB\\
+\fact{Rust}{P2} & One common relabelling of the four bases & \nWeightedC & \nUniformC\\
+\fact{Rust}{P3} & Separate base relabellings for each balance & \nWeightedD & \nUniformD\\
+\fact{Rust}{P4} & Separate choices of what to count & \nWeightedE & \nUniformE\\
+\fact{Rust}{P5} & Vary base positions and repeated-letter roles & \nWeightedF & \nUniformF\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+\smallprint{Both filters allow the standard cost plus one standard deviation of cost in the full permutation population. The populations overlap and provide two sensitivity checks.}
+
+\sub{A pattern we found ourselves}
+Choose two allowed letters at each position. For instance, TG / TG / TG means T or G in all three positions. Summing the proton counts of the eight encoded side chains gives
+\[
+49+33+25+69+25+25+1+1=\mathbf{228}.
+\]
+We found three more groups with exactly the same total. We required four different amino acid compositions and no shared codons. How impressive is that?
+
+\begin{gridtable}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rr@{}}
+\toprule
+\textbf{What counts as a match in the weighted set?} & \textbf{Tables} & \textbf{Share}\\
+\midrule
+Our four groups, exactly 228 protons & \nBoxFixed & 0.0214\%\\
+Same four groups, any common proton total & \nBoxValue & 0.0312\%\\
+Any four eligible groups, any common proton total & \nBoxFree & 8.61\%\\
+Also choose a common count type & \nBoxAny & 12.49\%\\
+\bottomrule
+\end{tabular*}
+\end{gridtable}
+\panel{Rust}{Two very different effects}{Our own example becomes about 585 times as frequent when we replay its selection. The four published targets remain rare even at P5. Neither exercise includes the freedom to choose another biological object, such as a protein.}

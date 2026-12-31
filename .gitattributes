@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.pdf binary
+*.bz2 binary
+references/source2017/* -text -whitespace linguist-vendored

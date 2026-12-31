@@ -1,0 +1,16 @@
+% Compile from the repository root with tectonic -o output/pdf paper/genetic-code-audit.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,top=23mm,bottom=23mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec,amsmath,booktabs,tikz,fancyhdr,hyperref}
+\usetikzlibrary{arrows.meta,calc}
+\input{design}
+\input{numbers}
+\begin{document}
+\input{sections/01-question}
+\input{sections/02-audit}
+\input{sections/03-conditioning}
+\input{sections/04-search}
+\input{sections/05-optimum}
+\input{sections/06-residual}
+\input{sections/07-evidence}
+\end{document}

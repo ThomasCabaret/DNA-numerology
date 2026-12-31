@@ -1,0 +1,26 @@
+\heading{01}{PUBLISHED CLAIMS}{What the calculations establish}
+\lead{The 2013 paper already models some biology. Its Appendix B varies family structure, filters for translation costs and constrains overall mass balance. The first question is which variation still belongs in the comparison.\src{1}}
+
+\sub{2013 \enspace A product of three frequencies}
+Four codons with the same first two letters form a family. A family is whole if all four share a meaning and split otherwise. A transformation exchanges letters in a way that links families across this divide.
+
+Let \(A\) denote a high arithmetic score, \(G\) a high graphical score and \(R\) the specified pattern of transformations. The published multiplication is arithmetically correct.
+\[
+ \underbrace{1.5\times10^{-8}}_{A}\ \times\
+ \underbrace{9.4\times10^{-5}}_{G}\ \times\
+ \underbrace{0.017}_{R}\ =\ 2.397\times10^{-14}.
+\]
+The exact joint probability is \(P(A)\,P(G\mid A)\,P(R\mid A,G)\). The authors cite a separate computational study suggesting negligible dependence. Appendix B gives too little detail to verify the two conditional probabilities at these extreme thresholds. It also acknowledges that other kinds of patterns might have qualified.
+
+\panel{Blue}{A checkable limit on the inference}{If the comparison fixes which codon families split, the observed transformation pattern is guaranteed. Then \(P(R\mid A,G)=1\) whenever the conditioning event is possible. The other two probabilities also change. Simply dropping the factor 0.017 would leave an inconsistent calculation.}
+
+\sub{2017 \enspace Two discrepancies we can verify}
+A later paper uses a different score and supplies a public generator.\src{2,3} These findings apply to that later test.
+
+\fact{Rust}{The example reverses a probability.} The text gives each family starting with two G or C bases a 90\% chance of staying whole. The example passes 0.9 as the probability of splitting. The implemented comparison keeps only integers 145 through 159 out of 160 possible draws, or 9.375\%. We cannot tell which settings produced the published table.
+
+\fact{Rust}{Zero successes do not set a hard upper bound.} The paper treats no joint successes in \(10^{10}\) trials as an upper estimate of \(10^{-10}\). At that very probability, zero successes would still occur about 37\% of the time. For independent trials with constant probability, the one-sided 95\% upper confidence limit is
+\[
+  1-0.05^{1/10^{10}}\ \simeq\ 3.0\times10^{-10}.
+\]
+\smallprint{This interval addresses simulation uncertainty alone. It leaves the choice of search procedure and the model of alternative codes open.}

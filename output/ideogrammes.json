@@ -1,0 +1,95 @@
+{
+  "all_codes": [
+    737056,
+    891584,
+    492864
+  ],
+  "tMS": {
+    "strict": {
+      "n": 1402,
+      "fixed_tie": 19,
+      "best_tie": 19,
+      "mirrors": 18,
+      "nucleons": 2,
+      "best_unit": 2,
+      "elegant": 3,
+      "nucleons_ideo": 1,
+      "best_unit_ideo": 1,
+      "best_unit_mirrors": 1,
+      "elegant_ideo": 1,
+      "all": 1
+    },
+    "wide": {
+      "n": 2850168,
+      "fixed_tie": 10188,
+      "best_tie": 10691,
+      "mirrors": 10679,
+      "nucleons": 255,
+      "best_unit": 4872,
+      "elegant": 337,
+      "nucleons_ideo": 2,
+      "best_unit_ideo": 16,
+      "best_unit_mirrors": 13,
+      "elegant_ideo": 4,
+      "all": 2
+    },
+    "examples": [
+      "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "FFLLRRRRYY**CC*MLLLLVVVVKKHHSSSSIIIWGGGGEEDDRRSSAAAAPPPPQQNNTTTT",
+      "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+      "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+      "FFLLSSSSHH**QQ*MLLLLPPPPDDEERRRRIIIWTTTTKKNNSSRRAAAAVVVVCCYYGGGG",
+      "FFLLSSSSHH**QQ*MLLLLPPPPNNEERRRRIIIWTTTTKKDDSSRRAAAAVVVVCCYYGGGG",
+      "YYLLSSSSNN**FF*MLLLLPPPPEEQQRRRRIIIWTTTTDDKKSSRRVVVVAAAAHHCCGGGG"
+    ]
+  },
+  "MS": {
+    "strict": {
+      "n": 155786,
+      "fixed_tie": 252,
+      "best_tie": 255,
+      "mirrors": 299,
+      "nucleons": 10,
+      "best_unit": 367,
+      "elegant": 8,
+      "nucleons_ideo": 1,
+      "best_unit_ideo": 1,
+      "best_unit_mirrors": 1,
+      "elegant_ideo": 1,
+      "all": 1
+    },
+    "wide": {
+      "n": 10040514,
+      "fixed_tie": 22694,
+      "best_tie": 25328,
+      "mirrors": 19687,
+      "nucleons": 876,
+      "best_unit": 21998,
+      "elegant": 935,
+      "nucleons_ideo": 2,
+      "best_unit_ideo": 53,
+      "best_unit_mirrors": 23,
+      "elegant_ideo": 6,
+      "all": 2
+    },
+    "examples": [
+      "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPHHKKRRRRIIIMTTTTNNQQSSRRVVVVAAAADDEEGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVNNKKGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPEEDDRRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "FFLLSSSSYY**CC*WLLLLPPPPDDEERRRRIIIMTTTTQQHHSSRRAAAAVVVVKKNNGGGG",
+      "FFLLRRRRYY**CC*MLLLLVVVVKKHHSSSSIIIWGGGGEEDDRRSSAAAAPPPPQQNNTTTT",
+      "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAADDEEPPPP",
+      "FFLLSSSSYY**CC*WLLLLVVVVKKQQRRRRIIIMTTTTHHNNSSRRGGGGAAAAEEDDPPPP",
+      "YYLLRRRREE**DD*MLLLLPPPPQQCCSSSSIIIWVVVVKKFFRRSSAAAAGGGGNNHHTTTT",
+      "YYLLRRRREE**DD*MLLLLVVVVQQCCSSSSIIIWPPPPKKFFRRSSAAAAGGGGNNHHTTTT",
+      "HHLLRRRREE**DD*MLLLLGGGGQQFFSSSSIIIWVVVVKKCCRRSSAAAAPPPPNNYYTTTT"
+    ]
+  }
+}

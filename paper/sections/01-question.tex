@@ -1,0 +1,44 @@
+\pdfbookmark[1]{What counts as exceptional?}{question}
+{\fontsize{30}{34}\selectfont\bfseries What counts as exceptional?\par}
+\lead{In \emph{The “Wow! signal” of the terrestrial genetic code} (2013), shCherbak and Makukov report numerical balances and visual symmetries in the mapping from codons to amino acids.\src{1} How often would a search find something equally striking?}
+
+\panel{Blue}{A concrete example from Figure 5b}{Among 36 codons with exactly two identical letters, three groups of six each total 333 nucleons. The other 18 total 999. Would a different repeated number have counted? Could we have regrouped the codons? The paper’s statistical test explicitly sets aside the triple 333. The example illustrates why the acceptance rule matters.}
+
+A regular pentagon is one target. A square, a pentagon or ten points in a line make a wider target. Seeing the winning shape tells us little about which alternatives the search would have accepted.
+
+\sub{Four possible sources of an apparent signal}
+\begin{tikzpicture}[x=.995mm,y=1mm, every node/.style={inner sep=0pt},
+link/.style={draw=Slate!60,line width=.7pt}, arrow/.style={link,-{Stealth[length=2mm]}}]
+\fill[Ink,rounded corners=3pt] (34,0) rectangle (134,-10);
+\node[text=white,font=\sffamily\bfseries] at (84,-5) {A pattern in the observed code};
+\draw[link] (84,-10)--(84,-14) (20,-14)--(148,-14);
+\foreach \x/\c/\n/\title/\body in {
+ 0/Sea/01/{Known\\biology}/{Which features follow from known biology?},
+ 42.6/Blue/02/{Candidate\\biology}/{Could a new idea be tested on fresh data?},
+ 85.2/Rust/03/{Researcher\\choices}/{Which objects, rules and scores could the search select?},
+ 127.8/Plum/04/{Residual\\surprise}/{How often does the same search succeed again?}}{
+ \draw[arrow] (\x+20,-14)--(\x+20,-18);
+ \fill[\c!7,rounded corners=2pt] (\x,-18) rectangle ++(40,-46);
+ \fill[\c] (\x,-18) rectangle ++(40,-1);
+ \node[anchor=north west,text=\c,font=\sffamily\bfseries\small] at (\x+3,-21){\n};
+ \node[anchor=north west,align=left,text=\c,font=\sffamily\bfseries\fontsize{11}{12}\selectfont] at (\x+3,-27){\title};
+ \node[anchor=north west,text width=34mm,align=left,font=\sffamily\fontsize{9.1}{11.4}\selectfont] at (\x+3,-39){\body};
+}
+\draw[draw=Rust,line width=.9pt] (105.2,-64)--(105.2,-68) (41,-68)--(127,-68);
+\foreach \x in {41,127}{\draw[draw=Rust,line width=.9pt,-{Stealth[length=2mm]}] (\x,-68)--(\x,-72);}
+\foreach \x/\title/\body in {
+0/{What qualifies?}/{Choose a score, the threshold for a match and how much to reward simplicity.},
+86/{Where may we look?}/{Expand the rules within one code (P0--P5), or allow other biological objects.}}{
+\draw[draw=Rust!55,rounded corners=2pt] (\x,-72) rectangle ++(82,-26);
+\node[anchor=north west,font=\sffamily\bfseries,text=Rust] at (\x+3,-75){\title};
+\node[anchor=north west,text width=75mm,align=left,font=\sffamily\fontsize{9.6}{12}\selectfont] at (\x+3,-81){\body};}
+\draw[draw=Rust,line width=.9pt,-{Stealth[length=2mm]}] (127,-98)--(127,-103);
+\fill[Rust!6,rounded corners=2pt] (0,-103) rectangle (168,-120);
+\foreach \x/\level/\name in {14/0/Fixed rules,42/1/One unit,70/2/One map,98/3/Many maps,126/4/Many units,154/5/Base roles}{
+\node[text=Rust,font=\sffamily\bfseries\small] at (\x,-108){P\level};
+\node[font=\sffamily\fontsize{8.8}{10}\selectfont] at (\x,-115){\name};}
+\foreach \x in {28,56,84,112,140}{\draw[Rust!70,-{Stealth[length=1.5mm]}] (\x-3,-108)--(\x+3,-108);}
+\end{tikzpicture}
+\smallprint{Figure 1. The four explanations can overlap. Box size carries no quantitative meaning. A biological constraint can change how often a flexible search succeeds.}
+
+\panel{Sea}{The question this paper can answer}{How far must we widen the search before alternative codes produce comparable results? We first check the published calculations, then vary the constraints and give every comparison table the same opportunities to succeed.}
